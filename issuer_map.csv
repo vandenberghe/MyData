@@ -1,0 +1,356 @@
+iso_alpha3,numista_issuer_code,numista_issuer_name,link_type,match_method
+AFG,afghanistan,Afghanistan,own,wikidata
+ALB,albanie,Albania,own,wikidata
+DZA,algerie,Algeria,own,wikidata
+AND,andorre,Andorra,own,wikidata
+AGO,angola,Angola,own,wikidata
+ATA,antarctica,Antarctica,own,wikidata
+ATG,antigua-et-barbuda,Antigua and Barbuda,own,wikidata
+ARG,argentine,Argentina,own,wikidata
+ARM,armenie,Armenia,own,wikidata
+AUS,australie,Australia,own,wikidata
+CCK,cocos,Cocos (Keeling) Islands,own,wikidata
+NFK,norfolk_island,Norfolk island,own,wikidata
+AUT,autriche,Austria,own,wikidata
+AZE,azerbaidjan,Azerbaijan,own,wikidata
+BHS,bahamas,"Bahamas, The",own,wikidata
+BHR,bahrein,Bahrain,own,wikidata
+BGD,bangladesh,Bangladesh,own,wikidata
+BRB,barbade,Barbados,own,wikidata
+BLR,bielorussie,Belarus,own,wikidata
+BEL,belgique,Belgium,own,wikidata
+BLZ,belize,Belize (1973-date),own,wikidata
+BEN,benin,Benin (1975-date),own,wikidata
+BTN,bhoutan,Bhutan,own,wikidata
+BOL,bolivie,Bolivia,own,wikidata
+BIH,bosnie-herzegovine,Bosnia and Herzegovina,own,wikidata
+BWA,botswana,Botswana,own,wikidata
+BVT,bouvet_island,Bouvet Island,own,wikidata
+BRA,bresil,Brazil,own,wikidata
+GGY,guernesey,Guernsey,own,wikidata
+IMN,ile_de_man,Isle of Man,own,wikidata
+JEY,jersey,Jersey,own,wikidata
+BRN,brunei,Brunei,own,wikidata
+BGR,bulgarie,Bulgaria,own,wikidata
+BFA,burkina-faso,Burkina Faso,own,wikidata
+BDI,burundi,Burundi,own,wikidata
+KHM,cambodge,Cambodia,own,wikidata
+CMR,cameroun,Cameroon (1960-date),own,wikidata
+CAN,canada,Canada,own,wikidata
+CPV,cap-vert,Cape Verde,own,wikidata
+CAF,republique_centrafricaine,Central African Republic,own,wikidata
+TCD,tchad,Chad,own,wikidata
+CHL,chili,Chile,own,wikidata
+CHN,chine,"China, People's Republic of",own,wikidata
+HKG,hong_kong,Hong Kong,own,wikidata
+CXR,chritmas_island,Christmas Island,own,wikidata
+COL,colombie,Colombia,own,wikidata
+COM,comores,Comoros,own,wikidata
+COD,republique_democratique_du_congo,"Congo, Democratic Republic of the",own,wikidata
+COG,congo-brazzaville,"Congo, Republic of the",own,wikidata
+COK,iles_cook,Cook Islands,own,wikidata
+CRI,costa_rica,Costa Rica,own,wikidata
+HRV,croatie,Croatia,own,wikidata
+CUB,cuba,Cuba,own,wikidata
+CYP,cyprus_koinon_rom_prov,"Cyprus, Koinon of",own,wikidata
+CYP,chypre,Cyprus,own,wikidata
+CZE,republique_tcheque,Czech Republic,own,wikidata
+DNK,danemark,Denmark,own,wikidata
+FRO,feroe,Faroe Islands,own,wikidata
+GRL,groenland,Greenland,own,wikidata
+DJI,djibouti_period,Djibouti (1977-date),own,wikidata
+DMA,dominica,Dominica,own,wikidata
+DOM,republique_dominicaine,Dominican Republic (1844-date),own,wikidata
+ECU,equateur,Ecuador,own,wikidata
+EGY,egypte,Egypt,own,wikidata
+EGY,egypt_province,Egypt,own,wikidata
+SLV,salvador,El Salvador,own,wikidata
+GNQ,guinee_equatoriale,Equatorial Guinea,own,wikidata
+ERI,erythree,Eritrea,own,wikidata
+EST,estonie,Estonia,own,wikidata
+SWZ,swaziland,Eswatini,own,wikidata
+SWZ,swaziland_eswatini_section,Eswatini,own,wikidata
+ETH,ethiopie,Ethiopia,own,wikidata
+FJI,fidji,Fiji,own,wikidata
+FIN,finlande,Finland,own,wikidata
+FRA,france,France,own,wikidata
+GUF,french-guiana,French Guiana,own,wikidata
+PYF,french-oceania,French Oceania,own,wikidata
+PYF,polynesie_francaise,French Polynesia,own,wikidata
+GLP,guadeloupe,Guadeloupe,own,wikidata
+MTQ,martinique,Martinique,own,wikidata
+MYT,mayotte,Mayotte,own,wikidata
+NCL,nouvelle-caledonie,New Caledonia,own,wikidata
+REU,reunion,Réunion,own,wikidata
+BLM,saint-bartholomew,Saint Barthelemy,own,wikidata
+SPM,st-pierre-et-miquelon,Saint-Pierre and Miquelon,own,wikidata
+WLF,wallis-et-futuna,Wallis and Futuna,own,wikidata
+GAB,gabon,Gabon,own,wikidata
+GMB,gambie,"Gambia, The",own,wikidata
+GEO,georgie,Georgia (1991-date),own,wikidata
+DEU,allemagne,"Germany, Federal Republic of",own,wikidata
+GHA,ghana,Ghana (1957-date),own,wikidata
+GRC,grece,Greece,own,wikidata
+SYR,syrie,Syria,own,wikidata
+SYR,syria_section,Syria,own,wikidata
+SYR,greater_syria_qarmatids,"Greater Syria, Qarmatids of",own,wikidata
+SYR,syria_province,Syria,own,wikidata
+GRD,grenada,Grenada,own,wikidata
+GTM,guatemala,Guatemala,own,wikidata
+GIN,guinee,Guinea,own,wikidata
+GNB,guinee_bissau,Guinea-Bissau (1976-date),own,wikidata
+GUY,guyana,Guyana,own,wikidata
+HTI,haiti,Haiti (1804-date),own,wikidata
+HND,honduras,Honduras,own,wikidata
+HUN,hongrie,Hungary,own,wikidata
+ISL,islande,Iceland,own,wikidata
+IND,inde,India,own,wikidata
+IDN,indonesie,Indonesia (1949-date),own,wikidata
+IRN,iran,Iran,own,wikidata
+IRN,persia,Persian Empires,own,wikidata
+IRQ,irak,Iraq,own,wikidata
+IRQ,iraq_buyids,"Iraq, Buyids of",own,wikidata
+IRQ,iraq_qara_qoyunlu,"Iraq, Qara Qoyunlu of",own,wikidata
+IRL,irlande,Ireland,own,wikidata
+ISR,israel,Israel,own,wikidata
+ITA,italie,Italy,own,wikidata
+CIV,cote-d-ivoire,Ivory Coast,own,wikidata
+JAM,jamaique,Jamaica,own,wikidata
+JPN,japon,Japan,own,wikidata
+JOR,jordanie,Jordan,own,wikidata
+KAZ,kazakhstan,Kazakhstan,own,wikidata
+KEN,kenya,Kenya,own,wikidata
+KIR,kiribati,Kiribati,own,wikidata
+KWT,koweit,Kuwait,own,wikidata
+KGZ,kirghizistan,Kyrgyzstan,own,wikidata
+LAO,laos,Laos,own,wikidata
+LVA,lettonie,Latvia,own,wikidata
+LBN,liban,Lebanon,own,wikidata
+LSO,lesotho,Lesotho,own,wikidata
+LBR,liberia,Liberia,own,wikidata
+LBY,libye,Libya,own,wikidata
+LIE,liechtenstein,Liechtenstein,own,wikidata
+LTU,lituanie,Lithuania,own,wikidata
+LUX,luxembourg,Luxembourg,own,wikidata
+MDG,madagascar,Madagascar,own,wikidata
+MWI,malawi,Malawi,own,wikidata
+MYS,malaisie,Malaysia,own,wikidata
+MDV,maldives,Maldives,own,wikidata
+MLI,mali_period,Mali (1960-date),own,wikidata
+MLT,malte,Malta,own,wikidata
+MHL,marshall,Marshall Islands,own,wikidata
+MRT,mauritanie,Mauritania,own,wikidata
+MUS,maurice,Mauritius,own,wikidata
+MEX,mexique,Mexico,own,wikidata
+FSM,micronesia,"Micronesia, Federated States of",own,wikidata
+MDA,moldavie,Moldova,own,wikidata
+MCO,monaco_notgeld,Monacan notgeld,own,wikidata
+MCO,monaco,Monaco,own,wikidata
+MNG,mongolie,Mongolia,own,wikidata
+MNE,montenegro,Montenegro,own,wikidata
+MAR,maroc,Morocco,own,wikidata
+MOZ,mozambique,Mozambique,own,wikidata
+MMR,myanmar,Myanmar,own,wikidata
+NAM,namibie,Namibia,own,wikidata
+NRU,nauru,Nauru,own,wikidata
+NPL,nepal,Nepal,own,wikidata
+NPL,nepal_medieval,Nepal (medieval),own,wikidata
+NLD,pays-bas,Netherlands,own,wikidata
+ABW,aruba,Aruba,own,wikidata
+CUW,curacao,Curaçao,own,wikidata
+NZL,nouvelle-zelande,New Zealand,own,wikidata
+TKL,tokelau,Tokelau,own,wikidata
+NIC,nicaragua,Nicaragua,own,wikidata
+NER,niger,Niger,own,wikidata
+NGA,nigeria,Nigeria,own,wikidata
+NIU,niue,Niue,own,wikidata
+PRK,coree_du_nord,North Korea,own,wikidata
+MKD,macedoine,North Macedonia,own,wikidata
+NOR,norvege,Norway,own,wikidata
+OMN,uman_buyids,"Uman, Buyids of",own,wikidata
+OMN,uman_qarmatids,"Uman, Qarmatids of",own,wikidata
+OMN,oman,Oman,own,wikidata
+PAK,pakistan,Pakistan,own,wikidata
+PLW,palaos,Palau,own,wikidata
+PSE,palestin,Palestine,own,name
+PSE,palestine_fantasy,Palestine,own,name
+PAN,panama,Panama,own,wikidata
+PNG,papouasie-nouvelle-guinee,Papua New Guinea,own,wikidata
+PRY,paraguay,Paraguay,own,wikidata
+PER,perou,Peru,own,wikidata
+PHL,philippines_notgeld,Philippine notgeld,own,wikidata
+PHL,philippines,Philippines,own,wikidata
+POL,pologne,Poland,own,wikidata
+PRT,portugal,Portugal,own,wikidata
+QAT,qatar,Qatar,own,wikidata
+ROU,roumanie,Romania,own,wikidata
+RUS,russie,Russian Federation (1991-date),own,wikidata
+RWA,rwanda,Rwanda,own,wikidata
+KNA,st-kitts-and-neviss,Saint Kitts and Nevis,own,wikidata
+LCA,st-lucia,Saint Lucia,own,wikidata
+VCT,st-vincent,Saint Vincent and the Grenadines,own,wikidata
+WSM,samoa,Samoa,own,wikidata
+SMR,saint-marin,San Marino,own,wikidata
+STP,sao_tome-et-principe,São Tomé and Príncipe,own,wikidata
+SAU,saudi-arabia-period,Saudi Arabia (1932-date),own,wikidata
+SEN,senegal,Senegal,own,wikidata
+SRB,serbie,Serbia,own,wikidata
+SYC,seychelles,Seychelles,own,name
+SLE,sierra_leone,Sierra Leone,own,wikidata
+SGP,singapour,Singapore,own,wikidata
+SVK,slovaquie,Slovakia,own,wikidata
+SVN,slovenie,Slovenia,own,wikidata
+SLB,iles_salomon,Solomon Islands,own,wikidata
+SOM,somalie,Somalia,own,wikidata
+ZAF,afrique_du_sud,South Africa,own,wikidata
+KOR,coree_du_sud,South Korea,own,wikidata
+SSD,sud_soudan,South Sudan,own,wikidata
+ESP,espagne,Spain,own,wikidata
+LKA,ceylan,Sri Lanka,own,wikidata
+SDN,soudan,Sudan,own,wikidata
+SUR,suriname,Suriname,own,wikidata
+SWE,suede,Sweden,own,wikidata
+CHE,suisse,Switzerland (1848-date),own,wikidata
+TWN,taiwan,Taiwan,own,wikidata
+TJK,tadjikistan,Tajikistan,own,wikidata
+TZA,tanzanie,Tanzania,own,wikidata
+THA,thailande,Thailand,own,wikidata
+TLS,timor_oriental,Timor-Leste,own,wikidata
+TGO,togo,Togo,own,wikidata
+TON,tonga,Tonga,own,wikidata
+TTO,trinite-et-tobago,Trinidad and Tobago,own,wikidata
+TUN,tunisie,Tunisia,own,wikidata
+TUR,turquie,Turkey,own,wikidata
+TKM,turkmenistan,Turkmenistan,own,wikidata
+TUV,tuvalu,Tuvalu,own,wikidata
+UGA,ouganda,Uganda,own,wikidata
+UKR,ukraine,Ukraine,own,wikidata
+ARE,uae,United Arab Emirates,own,wikidata
+GBR,royaume-uni,United Kingdom,own,wikidata
+AIA,anguilla,Anguilla,own,wikidata
+BMU,bermudes,Bermuda,own,wikidata
+IOT,british-indian-ocean-territory,British Indian Ocean Territory,own,wikidata
+VGB,iles_vierges_britanniques,British Virgin Islands,own,wikidata
+CYM,iles_caimanes,Cayman Islands,own,wikidata
+GIB,gibraltar,Gibraltar,own,wikidata
+MSR,montserrat,Montserrat,own,wikidata
+SHN,sainte-helene_ascension,Saint Helena and Ascension,own,wikidata
+SGS,georgie-sandwich,South Georgia and the South Sandwich Islands,own,wikidata
+TCA,iles_turques-et-caiques,Turks and Caicos Islands,own,wikidata
+USA,etats-unis,United States,own,wikidata
+ASM,samoa-americaine,American Samoa,own,wikidata
+GUM,guam,Guam,own,wikidata
+MNP,northern_mariana_islands,Northern Mariana Islands,own,wikidata
+PRI,porto-rico,Puerto Rico,own,wikidata
+URY,uruguay,Uruguay,own,wikidata
+UZB,ouzbekistan,Uzbekistan,own,wikidata
+VUT,vanuatu,Vanuatu,own,wikidata
+VAT,vatican,Vatican City,own,wikidata
+VEN,venezuela,Venezuela,own,wikidata
+VNM,viet_nam,Vietnam,own,wikidata
+ESH,sahara_occidental,Western Sahara,own,name
+YEM,yemen,Yemen,own,wikidata
+ZMB,zambie,Zambia,own,wikidata
+ZWE,zimbabwe,Zimbabwe (1980-date),own,wikidata
+AND,zone_euro,Eurozone,shared,shared:EUR
+AUT,zone_euro,Eurozone,shared,shared:EUR
+BEL,zone_euro,Eurozone,shared,shared:EUR
+BGR,zone_euro,Eurozone,shared,shared:EUR
+HRV,zone_euro,Eurozone,shared,shared:EUR
+CYP,zone_euro,Eurozone,shared,shared:EUR
+EST,zone_euro,Eurozone,shared,shared:EUR
+FIN,zone_euro,Eurozone,shared,shared:EUR
+FRA,zone_euro,Eurozone,shared,shared:EUR
+GUF,zone_euro,Eurozone,shared,shared:EUR
+ATF,zone_euro,Eurozone,shared,shared:EUR
+DEU,zone_euro,Eurozone,shared,shared:EUR
+GRC,zone_euro,Eurozone,shared,shared:EUR
+GLP,zone_euro,Eurozone,shared,shared:EUR
+VAT,zone_euro,Eurozone,shared,shared:EUR
+IRL,zone_euro,Eurozone,shared,shared:EUR
+ITA,zone_euro,Eurozone,shared,shared:EUR
+LVA,zone_euro,Eurozone,shared,shared:EUR
+LTU,zone_euro,Eurozone,shared,shared:EUR
+LUX,zone_euro,Eurozone,shared,shared:EUR
+MLT,zone_euro,Eurozone,shared,shared:EUR
+MTQ,zone_euro,Eurozone,shared,shared:EUR
+MYT,zone_euro,Eurozone,shared,shared:EUR
+MCO,zone_euro,Eurozone,shared,shared:EUR
+MNE,zone_euro,Eurozone,shared,shared:EUR
+NLD,zone_euro,Eurozone,shared,shared:EUR
+PRT,zone_euro,Eurozone,shared,shared:EUR
+REU,zone_euro,Eurozone,shared,shared:EUR
+BLM,zone_euro,Eurozone,shared,shared:EUR
+MAF,zone_euro,Eurozone,shared,shared:EUR
+SPM,zone_euro,Eurozone,shared,shared:EUR
+SMR,zone_euro,Eurozone,shared,shared:EUR
+SVK,zone_euro,Eurozone,shared,shared:EUR
+SVN,zone_euro,Eurozone,shared,shared:EUR
+ESP,zone_euro,Eurozone,shared,shared:EUR
+ALA,zone_euro,Eurozone,shared,shared:EUR
+BEN,bceao,Western African States,shared,shared:XOF
+BFA,bceao,Western African States,shared,shared:XOF
+CIV,bceao,Western African States,shared,shared:XOF
+GNB,bceao,Western African States,shared,shared:XOF
+MLI,bceao,Western African States,shared,shared:XOF
+NER,bceao,Western African States,shared,shared:XOF
+SEN,bceao,Western African States,shared,shared:XOF
+TGO,bceao,Western African States,shared,shared:XOF
+CMR,beac,Central African States,shared,shared:XAF
+CAF,beac,Central African States,shared,shared:XAF
+TCD,beac,Central African States,shared,shared:XAF
+COG,beac,Central African States,shared,shared:XAF
+GNQ,beac,Central African States,shared,shared:XAF
+GAB,beac,Central African States,shared,shared:XAF
+AIA,oeco,Eastern Caribbean States,shared,shared:XCD
+ATG,oeco,Eastern Caribbean States,shared,shared:XCD
+DMA,oeco,Eastern Caribbean States,shared,shared:XCD
+GRD,oeco,Eastern Caribbean States,shared,shared:XCD
+MSR,oeco,Eastern Caribbean States,shared,shared:XCD
+KNA,oeco,Eastern Caribbean States,shared,shared:XCD
+LCA,oeco,Eastern Caribbean States,shared,shared:XCD
+VCT,oeco,Eastern Caribbean States,shared,shared:XCD
+ASM,etats-unis,United States,foreign,foreign:USD
+BTN,inde,India,foreign,foreign:INR
+BES,etats-unis,United States,foreign,foreign:USD
+BVT,norvege,Norway,foreign,foreign:NOK
+IOT,etats-unis,United States,foreign,foreign:USD
+CXR,australie,Australia,foreign,foreign:AUD
+CCK,australie,Australia,foreign,foreign:AUD
+COK,nouvelle-zelande,New Zealand,foreign,foreign:NZD
+ECU,etats-unis,United States,foreign,foreign:USD
+SLV,etats-unis,United States,foreign,foreign:USD
+FRO,danemark,Denmark,foreign,foreign:DKK
+GRL,danemark,Denmark,foreign,foreign:DKK
+GUM,etats-unis,United States,foreign,foreign:USD
+GGY,royaume-uni,United Kingdom,foreign,foreign:GBP
+HTI,etats-unis,United States,foreign,foreign:USD
+HMD,australie,Australia,foreign,foreign:AUD
+IMN,royaume-uni,United Kingdom,foreign,foreign:GBP
+JEY,royaume-uni,United Kingdom,foreign,foreign:GBP
+KIR,australie,Australia,foreign,foreign:AUD
+LSO,afrique_du_sud,South Africa,foreign,foreign:ZAR
+LIE,suisse,Switzerland (1848-date),foreign,foreign:CHF
+MHL,etats-unis,United States,foreign,foreign:USD
+FSM,etats-unis,United States,foreign,foreign:USD
+NAM,afrique_du_sud,South Africa,foreign,foreign:ZAR
+NRU,australie,Australia,foreign,foreign:AUD
+NIU,nouvelle-zelande,New Zealand,foreign,foreign:NZD
+NFK,australie,Australia,foreign,foreign:AUD
+MNP,etats-unis,United States,foreign,foreign:USD
+PLW,etats-unis,United States,foreign,foreign:USD
+PSE,israel,Israel,foreign,foreign:ILS
+PSE,jordanie,Jordan,foreign,foreign:JOD
+PAN,etats-unis,United States,foreign,foreign:USD
+PCN,nouvelle-zelande,New Zealand,foreign,foreign:NZD
+PRI,etats-unis,United States,foreign,foreign:USD
+SJM,norvege,Norway,foreign,foreign:NOK
+TLS,etats-unis,United States,foreign,foreign:USD
+TKL,nouvelle-zelande,New Zealand,foreign,foreign:NZD
+TCA,etats-unis,United States,foreign,foreign:USD
+TUV,australie,Australia,foreign,foreign:AUD
+UMI,etats-unis,United States,foreign,foreign:USD
+VGB,etats-unis,United States,foreign,foreign:USD
+VIR,etats-unis,United States,foreign,foreign:USD
+ESH,maroc,Morocco,foreign,foreign:MAD
+GBR,england,,own,override

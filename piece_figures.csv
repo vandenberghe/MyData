@@ -1,0 +1,737 @@
+numista_id,qid,matched_text,side,cue,match_score,is_issuing_ruler
+386479,Q43274,Charles III,obverse,ruler_name,,True
+404193,Q223419,Manuel A. Roxas,obverse,portrait,7.72,False
+206914,Q312539,Diosdado P. Macapagal,obverse,portrait,7.79,False
+437892,Q1480,Corazon C. Aquino,obverse,portrait,9.2,False
+206814,Q53435,Mieszko I,obverse,portrait,9.95,False
+207463,Q53436,Boleslaw I the Brave,obverse,portrait,8.71,False
+207463,Q53440,Boleslaw I,watermark,portrait,7.8,False
+207465,Q53457,Kazimierz III Wielki,obverse,portrait,10.38,False
+230977,Q54056,Zygmunt I Stary,obverse,portrait,10.04,False
+206927,Q53454,John III Sobieski,obverse,portrait,10.1,False
+396840,Q313581,Nicolae Iorga,obverse,portrait,9.0,False
+396841,Q77177,George Enescu,obverse,portrait,7.81,False
+396843,Q454321,Nicolae Grigorescu,obverse,lead,8.85,False
+312374,Q5332155,Ecaterina Teodoroiu,obverse,portrait,8.85,False
+396846,Q781514,Aurel Vlaicu,obverse,portrait,8.77,False
+396847,Q315132,Ion Luca Caragiale,obverse,portrait,8.97,False
+396849,Q381256,Lucian Blaga,obverse,portrait,8.77,False
+396850,Q184935,Mihai Eminescu,obverse,portrait,9.38,False
+419368,Q319950,Sergio Osmeña,obverse,portrait,9.19,False
+538363,Q317378,Malietoa Tanumafili II,obverse,portrait,9.05,False
+362748,Q1503,Manuel L. Quezon,obverse,portrait,9.33,False
+590352,Q318481,Apolinario Mabini,obverse,portrait,9.12,False
+9762,Q37677,Francisco Solano Lopez,obverse,portrait,10.21,False
+203903,Q109371659,Adela Speratti,obverse,portrait,6.7,False
+203903,Q109371660,Celsa Speratti,obverse,dates,6.7,False
+202312,Q235648,Carlos Antonio Lopez,obverse,portrait,9.05,False
+292380,Q34063,José Gaspar Rodríguez de Francia,obverse,portrait,10.15,False
+610224,Q399102,Agustín Pío Barrios,obverse,portrait,8.77,False
+610224,Q1395857,José Asunción Flores,obverse,portrait,8.37,False
+208348,Q1708890,José Abelardo Quiñones Gonzáles,obverse,portrait,6.96,False
+207875,Q567582,Raul Porras Barrenechea,watermark,lead,8.37,False
+335051,Q266816,José María Arguedas Altamirano,obverse,dates,7.6,False
+205399,Q330670,Abraham Valdelomar Pinto,obverse,portrait,6.96,False
+335053,Q970449,María Rostworowski,obverse,lead,8.51,False
+227011,Q736566,Jorge Basadre Grohmann,obverse,lead,7.05,False
+300713,Q3057891,Pedro Paulet,obverse,lead,8.51,False
+254359,Q244383,Isabel Flores de Oliva,obverse,portrait,7.62,False
+393807,Q7802962,Tilsa Tsuchiya,obverse,lead,8.32,False
+496418,Q1500,Jose Rizal,obverse,portrait,9.65,False
+187351,Q313604,Andres Bonifacio,obverse,portrait,9.19,False
+576322,Q1503,Manuel L. Quezon,obverse,portrait,9.33,False
+117669,Q167477,Antonio da Padova,obverse,lead,6.59,False
+304715,Q6104546,Amador,watermark,portrait,8.71,False
+304719,Q6104546,Rei Amador,watermark,portrait,8.01,False
+202244,Q259331,Yusof bin Ishak,obverse,portrait,9.1,False
+203037,Q259331,Yusof bin Ishak,obverse,portrait,9.1,False
+202498,Q259331,Yusof bin Ishak,obverse,portrait,9.1,False
+205537,Q259331,Yusof bin Ishak,obverse,portrait,9.1,False
+205540,Q259331,Yusof bin Ishak,obverse,portrait,9.1,False
+229025,Q259331,Yusof bin Ishak,obverse,portrait,9.1,False
+238,Q2339347,Ivan Grohar,obverse,dates,8.55,False
+239,Q314886,Jože Plečnik,obverse,dates,8.88,False
+242,Q156902,Primož Trubar,obverse,portrait,8.88,False
+243,Q1031,France Prešeren,obverse,portrait,9.34,False
+40655,Q9682,Elizabeth II,obverse,ruler_name,,True
+610345,Q43274,Charles III,obverse,ruler_name,,True
+441954,Q43274,Charles III,obverse,ruler_name,,True
+1052,Q50184,Yi Sun-sin,obverse,titled,7.33,False
+204236,Q486291,Yi Hwang,obverse,dates,8.59,False
+207964,Q37682,Sejong the Great,obverse,titled,10.3,False
+202588,Q167444,John Garang de Mabior,obverse,portrait,8.92,False
+340867,Q5968088,Isaac Theophilus Akunna Wallace-Johnson,obverse,lead,8.2,False
+335269,Q4843124,Bai Bureh,obverse,portrait,8.37,False
+325643,Q7387465,Sooliman Ernest Rogers,reverse,portrait,6.25,False
+325642,Q5304310,Oloh,reverse,titled,7.9,False
+304391,Q6104546,Rei Amador,obverse,portrait,8.01,False
+202978,Q57298,Abdullah Bin Abdulaziz,obverse,ruler_name,,True
+412291,Q367825,Salman bin Abdulaziz,obverse,ruler_name,,True
+412292,Q367825,Salman Bin Abdulaziz Al Saud,obverse,titled,10.7,True
+412890,Q367825,Salman Bin Abdulaziz Al Saud,obverse,portrait,10.7,True
+343234,Q367825,King Salman,obverse,lead,9.7,True
+372099,Q151509,Abdulaziz,obverse,portrait,10.67,False
+204324,Q202815,Vuk Stefanović Karadžić,obverse,portrait,9.21,False
+7615,Q738679,Bernardino Caballero,obverse,portrait,8.77,False
+204268,Q523458,Petar Petrović Njegoš,obverse,portrait,7.92,False
+204326,Q523458,Petar Petrović Njegoš,obverse,portrait,7.92,False
+204326,Q362081,Petar II PetroviĆ Njegoš,reverse,portrait,6.19,False
+204328,Q719121,Stevan Stojanović Mokranjac,obverse,lead,8.89,False
+204329,Q9036,Nikola Tesla,obverse,portrait,9.2,False
+204331,Q264453,Nadežda Petrović,obverse,portrait,8.92,False
+204335,Q463896,Jovan Cvijić,obverse,portrait,8.73,False
+204336,Q216003,Ðorde Vajfert,obverse,portrait,7.12,False
+204337,Q89054,Milutin Milanković,obverse,portrait,8.8,False
+204339,Q89188,Slobodan Jovanović,obverse,portrait,8.44,False
+204268,Q362081,Petar II PetroviĆ Njegoš,reverse,portrait,6.19,False
+4979,Q599092,José Eduvigis Díaz,obverse,portrait,9.51,False
+10815,Q379670,José Félix Estigarribia,obverse,portrait,8.85,False
+207753,Q160554,Muhammad Ali Jinnah,obverse,portrait,10.7,False
+258918,Q5741532,Hermila Galindo,obverse,portrait,8.65,False
+135488,Q218134,Stephen the Great,obverse,titled,7.3,False
+206675,Q218134,Stephen the Great,obverse,lead,6.3,False
+202336,Q218134,Ştefan cel Mare,obverse,portrait,6.3,False
+215899,Q218134,Ştefan cel Mare,obverse,portrait,6.3,False
+215902,Q218134,Ştefan cel Mare,obverse,portrait,6.3,False
+215905,Q218134,Ştefan cel Mare,obverse,portrait,6.3,False
+215907,Q218134,Ştefan cel Mare,obverse,portrait,6.3,False
+215909,Q218134,Ştefan cel Mare,obverse,portrait,6.3,False
+490245,Q3910,Albert II,obverse,ruler_name,,True
+483867,Q3910,Albert II,obverse,ruler_name,,True
+203108,Q720,Chinggis Khan,watermark,lead,9.45,False
+203122,Q720,Chinggis Khan,watermark,lead,9.45,False
+24329,Q57553,Mohammed VI,obverse,ruler_name,,True
+429745,Q57553,Mohammed VI,watermark,ruler_name,,True
+427564,Q57553,Mohammed VI,watermark,ruler_name,,True
+388125,Q57553,Mohammed VI,watermark,ruler_name,,True
+394923,Q57553,Mohammed VI,obverse,ruler_name,,True
+258918,Q2682469,Carmen Serdán,obverse,portrait,7.97,False
+212863,Q182276,Benito Juárez,obverse,titled,8.61,False
+201892,Q182276,Benito Juárez,obverse,lead,8.61,False
+272092,Q2166580,Seewoosagur Ramgoolam,obverse,titled,9.98,False
+212272,Q644659,John Chilembwe,watermark,titled,8.71,False
+320785,Q184945,Hastings Kamuzu Banda,obverse,titled,9.55,False
+333693,Q644659,John Chilembwe,obverse,titled,8.71,False
+333694,Q184945,Hastings Kamuzu Banda,obverse,portrait,9.55,False
+202971,Q4251692,Seri Paduka,obverse,portrait,6.0,False
+202971,Q317381,Abdul Rahman Ibni Al-Marhum Tuanku Muhammad,obverse,titled,8.14,False
+203263,Q317381,Abdul Rahman,obverse,titled,8.64,False
+205316,Q317381,Abdul Rahman,obverse,titled,8.64,False
+202043,Q317381,Abdul Rahman,obverse,portrait,8.64,False
+422155,Q219918,Samora Moisés Machel,obverse,lead,9.44,False
+207710,Q296317,Tunku Abdul Rahman Putra Al-Haj,reverse,lead,8.45,False
+208724,Q317381,Abdul Rahman,obverse,titled,8.64,False
+1837,Q2166580,Seewoosagur Ramgoolam,obverse,portrait,9.98,False
+1836,Q2166580,Seewoosagur Ramgoolam,obverse,portrait,9.98,False
+1832,Q2166580,Seewoosagur Ramgoolam,obverse,portrait,9.98,False
+40521,Q2166580,Seewoosagur Ramgoolam,obverse,portrait,9.98,False
+63897,Q2166580,Seewoosagur Ramgoolam,obverse,portrait,9.98,False
+98640,Q2166580,Seewoosagur Ramgoolam,obverse,portrait,9.98,False
+203478,Q50407006,Moilin Jean,obverse,titled,7.25,False
+207710,Q317381,Abdul Rahman,obverse,titled,8.64,False
+202591,Q167444,John Garang de Mabior,obverse,portrait,8.92,False
+422160,Q219918,Samora Moisés Machel,obverse,lead,9.44,False
+425341,Q219918,Samora Moisés Machel,obverse,lead,9.44,False
+203164,Q16010963,Ladi Kwali,reverse,lead,8.62,False
+203837,Q960892,Obafemi Awolowo,obverse,titled,8.98,False
+363725,Q401032,Ahmadu Bello,obverse,titled,8.71,False
+363723,Q181782,Nnamdi Azikiwe,obverse,titled,9.35,False
+363722,Q5131343,Clement Isong,obverse,titled,8.13,False
+203110,Q183813,Justin II,obverse,titled,7.37,False
+288279,Q12250314,Haitham ibn Tariq ibn Taymur,obverse,titled,8.86,True
+288281,Q12250314,Haitham ibn Tariq ibn Taymur,obverse,titled,8.86,True
+288347,Q12250314,Haitham ibn Tariq ibn Taymur,obverse,titled,8.86,True
+205106,Q441003,,override,override,,False
+203134,Q160554,Muhammad Ali Jinnah,obverse,portrait,10.7,False
+211571,Q160554,Muhammad Ali Jinnah,obverse,lead,9.7,False
+203693,Q160554,Muhammad Ali Jinnah,watermark,titled,10.7,False
+210860,Q160554,Mohammed Ali Jinnah,obverse,portrait,9.7,False
+210863,Q160554,Mohammed Ali Jinnah,obverse,portrait,9.7,False
+210867,Q160554,Mohammed Ali Jinnah,obverse,portrait,9.7,False
+203064,Q4737659,Alvan Ikoku,obverse,titled,8.1,False
+204640,Q335684,Abubakar Tafawa Balewa,obverse,titled,10.1,False
+206596,Q734986,Herbert Macaulay,obverse,portrait,8.65,False
+425343,Q219918,Samora Moisés Machel,obverse,lead,9.44,False
+425299,Q219918,Samora Moisés Machel,watermark,lead,9.44,False
+231565,Q194161,Aung San,obverse,lead,9.31,False
+212210,Q194161,Aung San,obverse,lead,9.31,False
+516566,Q154104,Sam Nujoma,obverse,titled,9.36,False
+516570,Q154104,Sam Nujoma,obverse,titled,9.36,False
+524901,Q705564,Hendrik Witbooi,obverse,portrait,8.02,False
+54953,Q154952,Willem-Alexander of the Netherlands,obverse,titled,10.45,True
+54956,Q154952,Willem-Alexander of the Netherlands,obverse,titled,10.45,True
+422177,Q219918,Samora Moisés Machel,obverse,lead,9.44,False
+434264,Q43274,Charles III,obverse,ruler_name,,True
+3927,Q9682,Elizabeth II,obverse,ruler_name,,True
+2620,Q9682,Elizabeth II,obverse,ruler_name,,True
+3928,Q9682,Elizabeth II,obverse,ruler_name,,True
+203875,Q33817,Edmund Hillary,obverse,portrait,10.7,False
+204854,Q455072,Kate Sheppard,obverse,lead,9.21,False
+210533,Q9682,Elizabeth II,obverse,ruler_name,,True
+210543,Q618651,Apirana Ngata,obverse,portrait,9.42,False
+210559,Q9123,Ernest Rutherford,obverse,titled,10.7,False
+2619,Q9682,Elizabeth II,obverse,ruler_name,,True
+212279,Q16090773,Rose Lomathinda Chibambo,obverse,lead,7.05,False
+202592,Q167444,John Garang de Mabior,obverse,portrait,8.92,False
+202603,Q167444,John Garang de Mabior,obverse,portrait,8.92,False
+208315,Q5668094,Alfredo Vasquez Acevedo,watermark,portrait,7.1,False
+207690,Q237914,Juana de Ibarbourou,obverse,portrait,9.05,False
+202931,Q2598203,Dámaso Antonio Larrañaga,watermark,portrait,8.37,False
+105614,Q450675,Francis,obverse,ruler_name,,True
+317489,Q8605,Simon Bolivar,reverse,portrait,9.7,False
+320371,Q8605,Simon Bolivar,reverse,portrait,9.7,False
+215192,Q8605,Simón Bolívar,obverse,portrait,9.7,False
+216017,Q8605,Simón Bolívar,obverse,portrait,9.7,False
+216019,Q8605,Simón Bolívar,obverse,portrait,9.7,False
+208164,Q3624022,José Félix Ribas,obverse,portrait,8.13,False
+208164,Q8605,Simon Bolivar,watermark,portrait,9.7,False
+208165,Q471325,Rafael Urdaneta,obverse,portrait,8.89,False
+208165,Q8605,Simon Bolivar,watermark,portrait,9.7,False
+208166,Q1358685,Simon Rodriguez,obverse,portrait,8.43,False
+208166,Q8605,Simon Bolivar,watermark,portrait,9.7,False
+208167,Q189779,Antonio Jose de Sucre,obverse,portrait,9.13,False
+208167,Q8605,Simon Bolivar,watermark,portrait,9.7,False
+208168,Q1361614,Ezequiel Zamora,obverse,portrait,8.2,False
+208170,Q8605,Simon Bolivar,obverse,portrait,9.7,False
+208334,Q1388990,Pedro Figari,watermark,portrait,8.58,False
+208169,Q311447,Francisco de Miranda,obverse,portrait,9.25,False
+208356,Q48659,Eduardo Fabini,watermark,portrait,8.32,False
+238828,Q1383771,Juan Zorrilla de San Martín,watermark,portrait,8.71,False
+381560,Q43274,Charles III,obverse,ruler_name,,True
+70544,Q9682,Elizabeth II,obverse,ruler_name,,True
+381563,Q43274,Charles III,obverse,ruler_name,,True
+381565,Q43274,Charles III,obverse,ruler_name,,True
+381566,Q43274,Charles III,obverse,ruler_name,,True
+381569,Q43274,Charles III,obverse,ruler_name,,True
+381571,Q43274,Charles III,obverse,ruler_name,,True
+70398,Q9682,Elizabeth II,obverse,ruler_name,,True
+10969,Q91,Abraham Lincoln,obverse,portrait,9.7,False
+50,Q11812,Thomas Jefferson,obverse,portrait,9.7,False
+53,Q8007,Franklin D. Roosevelt,obverse,portrait,8.2,False
+6918,Q9696,John F. Kennedy,obverse,portrait,9.7,False
+201805,Q23,George Washington,obverse,portrait,9.7,False
+201812,Q11812,Thomas Jefferson,obverse,portrait,9.7,False
+201558,Q91,Abraham Lincoln,obverse,portrait,9.7,False
+201824,Q178903,Alexander Hamilton,obverse,portrait,9.7,False
+201837,Q11817,Andrew Jackson,obverse,portrait,9.7,False
+201849,Q34836,Ulysses S. Grant,obverse,portrait,9.7,False
+201734,Q34969,Benjamin Franklin,obverse,portrait,9.7,False
+238829,Q1709567,José Pedro Varela,watermark,portrait,8.42,False
+278129,Q8605,Simón Bolívar,obverse,portrait,9.7,False
+203627,Q36014,Hồ Chí Minh,obverse,portrait,9.45,False
+204743,Q36014,Ho Chi Minh,obverse,portrait,9.45,False
+414644,Q43274,HM King Charles III,watermark,portrait,9.7,True
+414646,Q43274,Charles III,obverse,ruler_name,,True
+414646,Q159758,Joseph Mallord William Turner,reverse,portrait,9.37,False
+414647,Q43274,Charles III,obverse,ruler_name,,True
+414647,Q7251,Alan Turing,reverse,portrait,9.7,False
+215690,Q218134,,override,override,,False
+437892,Q222805,,override,override,,False
+203117,Q314105,,override,override,,False
+203122,Q314105,,override,override,,False
+203128,Q314105,,override,override,,False
+317248,Q314105,,override,override,,False
+341814,Q314105,,override,override,,False
+203117,Q720,,override,override,,False
+216671,Q720,,override,override,,False
+317249,Q720,,override,override,,False
+341817,Q720,,override,override,,False
+341818,Q720,,override,override,,False
+414644,Q36322,Jane Austen,reverse,portrait,9.45,False
+350090,Q8016,Winston Churchill,reverse,portrait,10.7,False
+204745,Q36014,Hồ Chí Minh,obverse,dates,9.45,False
+202790,Q36014,Hồ Chí Minh,obverse,dates,9.45,False
+204964,Q36014,Hồ Chí Minh,obverse,portrait,9.45,False
+205915,Q36014,Hồ Chí Minh,watermark,portrait,9.45,False
+5713,Q9682,Elizabeth II,obverse,ruler_name,,True
+31888,Q9682,Elizabeth II,obverse,ruler_name,,True
+31888,Q36517,Francis Drake,reverse,dates,7.7,False
+31887,Q9682,Elizabeth II,obverse,ruler_name,,True
+349636,Q167846,Zayed bin Sultan Al Nahyan,watermark,portrait,10.36,False
+31887,Q36517,Francis Drake,reverse,dates,7.7,False
+44469,Q36517,Francis Drake,reverse,dates,7.7,False
+272908,Q9682,Elizabeth II,obverse,ruler_name,,True
+215596,Q9682,Elizabeth II,obverse,ruler_name,,True
+248677,Q9682,Elizabeth II,obverse,ruler_name,,True
+248678,Q9682,Elizabeth II,obverse,ruler_name,,True
+248679,Q9682,Elizabeth II,obverse,ruler_name,,True
+248679,Q272519,Arthur Lewis,reverse,portrait,10.33,False
+350090,Q43274,Charles III,obverse,ruler_name,,True
+44469,Q9682,Elizabeth II,obverse,ruler_name,,True
+391963,Q167846,Zayed bin Sultan Al Nahyan,watermark,portrait,10.36,False
+462121,Q167846,Zayed bin Sultan Al Nahyan,watermark,portrait,10.36,False
+315788,Q2669462,Bobojon Gafurov,watermark,lead,6.93,False
+4187,Q186525,Julius K. Nyerere,obverse,portrait,9.65,False
+64902,Q318310,Abeid Amani Karume,obverse,portrait,8.85,False
+243212,Q186525,Julius Nyerere,obverse,portrait,9.65,False
+213513,Q186525,Julius Nyerere,obverse,portrait,9.65,False
+202885,Q186525,Julius Kambarage Nyerere,obverse,portrait,9.65,False
+208054,Q186525,Julius Kambarage Nyerere,watermark,portrait,9.65,False
+138317,Q548733,Rama X,obverse,portrait,9.7,True
+138316,Q548733,Maha Vajiralongkorn,obverse,portrait,10.7,True
+138313,Q548733,Rama X,obverse,portrait,10.7,True
+317869,Q548733,King Vajiralongkorn,obverse,lead,7.7,True
+317869,Q310992,Rama I,reverse,portrait,10.31,False
+317869,Q319675,Rama II,reverse,portrait,10.19,False
+204759,Q548733,King Vajiralongkorn,obverse,lead,7.7,True
+204759,Q319669,Rama III,reverse,portrait,10.18,False
+204759,Q312849,Rama IV,reverse,titled,10.37,False
+538617,Q548733,King Vajiralongkorn,obverse,lead,7.7,True
+538617,Q158861,Rama V,reverse,portrait,10.49,False
+203063,Q558794,Sadriddin Ayni,watermark,lead,6.03,False
+203059,Q2605267,Mirzo Tursunzoda,obverse,portrait,8.62,False
+177438,Q558794,Sadriddin Aynī,obverse,portrait,6.03,False
+202629,Q167444,John Garang de Mabior,obverse,portrait,8.92,False
+202616,Q167444,John Garang de Mabior,obverse,portrait,8.92,False
+202607,Q167444,John Garang de Mabior,obverse,portrait,8.92,False
+201860,Q167444,John Garang de Mabior,obverse,portrait,8.92,False
+202488,Q167444,John Garang de Mabior,obverse,portrait,8.92,False
+202618,Q167444,John Garang de Mabior,obverse,portrait,8.92,False
+447241,Q167444,John Garang,watermark,lead,8.92,False
+274262,Q167444,John Garang de Mabior,obverse,portrait,8.92,False
+420931,Q167444,John Garang de Mabior,watermark,lead,8.92,False
+538617,Q161389,Rama VI,reverse,titled,10.35,False
+69469,Q191045,Felipe VI,obverse,ruler_name,,True
+88649,Q45068,Carl XVI Gustaf,obverse,ruler_name,,True
+88650,Q45068,Carl XVI Gustaf,obverse,ruler_name,,True
+201994,Q55767,Astrid Lindgren,watermark,lead,9.7,False
+202000,Q455625,Evert Taube,watermark,lead,8.82,False
+202002,Q5443,Greta Garbo,watermark,lead,9.7,False
+205213,Q7546,Ingmar Bergman,watermark,lead,9.7,False
+205214,Q233951,Birgit Nilsson,obverse,dates,9.32,False
+205215,Q1267,Dag Hammarskjöld,obverse,dates,9.7,False
+167208,Q2605267,Mirzo Tursunzoda,obverse,portrait,8.62,False
+69470,Q191045,Felipe VI,obverse,ruler_name,,True
+202579,Q167444,John Garang de Mabior,obverse,portrait,8.92,False
+204710,Q548733,King Vajiralongkorn,obverse,lead,7.7,True
+204710,Q248893,Ananda Mahidol,reverse,portrait,10.4,False
+206385,Q664549,Cahit Arf,reverse,lead,8.74,False
+206387,Q5152,Mustafa Kemal Atatürk,obverse,portrait,9.7,False
+206387,Q587928,Mimar Kemaleddin,reverse,portrait,8.58,False
+206390,Q5152,Mustafa Kemal Atatürk,obverse,portrait,9.7,False
+206390,Q1136761,Fatma Aliye Topuz,reverse,portrait,9.05,False
+206392,Q5152,Mustafa Kemal Atatürk,obverse,portrait,9.7,False
+206562,Q5152,Mustafa Kemal Atatürk,obverse,portrait,9.7,False
+206562,Q378902,Yunus Emre,reverse,portrait,9.04,False
+204013,Q2355095,Magtymguly Pyragy,watermark,lead,8.57,False
+204017,Q2355095,Magtymguly Pyragy,watermark,lead,8.57,False
+140064,Q14974,Volodymyr the Great,reverse,portrait,6.57,False
+140065,Q188943,Yaroslav the Wise,reverse,portrait,9.2,False
+483856,Q332462,Ivan Franko,obverse,dates,9.36,False
+430430,Q371322,Mykhailo Hrushevskyi,watermark,portrait,6.33,False
+587050,Q134958,Taras Shevchenko,obverse,dates,9.45,False
+428714,Q336803,Hryhorii Skovoroda,obverse,dates,9.11,False
+591553,Q426509,Vasyl Stus,obverse,dates,8.87,False
+326931,Q167846,Zayed bin Sultan Al Nahyan,watermark,portrait,10.36,False
+326933,Q167846,Zayed bin Sultan Al Nahyan,watermark,portrait,10.36,False
+206385,Q5152,Mustafa Kemal Atatürk,obverse,portrait,9.7,False
+206382,Q4405321,Aydın Sayılı,reverse,portrait,8.32,False
+206382,Q5152,Mustafa Kemal Atatürk,obverse,portrait,9.7,False
+426916,Q5152,Mustafa Kemal Atatürk,obverse,portrait,9.7,False
+204677,Q548733,King Vajiralongkorn,obverse,lead,7.7,True
+204677,Q855252,Bhumibol Adulyadej,reverse,portrait,10.7,False
+195839,Q208497,Tupou VI,obverse,portrait,10.37,True
+195841,Q208497,Tupou VI,obverse,portrait,10.37,True
+74574,Q208497,Tupou VI,obverse,portrait,9.37,True
+74573,Q208497,Tupou VI,obverse,portrait,9.37,True
+206313,Q208497,Tupou V,obverse,titled,10.37,False
+206313,Q227716,George Tupou V,watermark,ruler_name,,True
+396702,Q208497,Tupou VI,obverse,titled,10.37,True
+204710,Q313124,Prajadhipok,reverse,portrait,10.36,False
+396703,Q208497,Tupou VI,obverse,titled,10.37,True
+396706,Q208497,Tupou VI,obverse,titled,10.37,True
+396707,Q208497,Tupou VI,obverse,titled,10.37,True
+396708,Q208497,Tupou VI,obverse,titled,10.37,True
+327280,Q111820943,Slaheddine el Amami,obverse,portrait,7.42,False
+208875,Q2740204,Tawhida Ben Cheikh,obverse,portrait,7.27,False
+207353,Q762261,Farhat Hached,obverse,portrait,8.01,False
+327281,Q1642894,Hedi Nouira,obverse,portrait,8.77,False
+426922,Q5152,Mustafa Kemal Atatürk,obverse,lead,9.7,False
+362474,Q5152,Mustafa Kemal Atatürk,obverse,portrait,9.7,False
+396704,Q208497,Tupou VI,obverse,titled,10.37,True
+206156,Q6134236,James Frederick Sangala,obverse,portrait,7.42,False
+10739,Q160554,Mohammad Ali Jinnah,obverse,lead,9.7,False
+207692,Q644659,John Chilembwe,obverse,portrait,8.71,False
+204771,Q57327,Hassanal Bolkiah,obverse,ruler_name,,True
+566315,Q57327,Hassanal Bolkiah,obverse,ruler_name,,True
+203614,Q57327,Hassanal Bolkiah,obverse,ruler_name,,True
+566317,Q57327,Hassanal Bolkiah,obverse,ruler_name,,True
+206046,Q57327,Hassanal Bolkiah,watermark,ruler_name,,True
+537216,Q552756,Paisius of Hilendar,obverse,titled,9.62,False
+202888,Q739990,Rwagasore,obverse,portrait,7.43,False
+205672,Q739990,Rwagasore,watermark,titled,7.43,False
+336614,Q739990,Louis Rwagasore,watermark,titled,9.43,False
+203427,Q739990,Rwagasore,watermark,titled,7.43,False
+369311,Q457201,Melchior Ndadaye,watermark,titled,10.12,False
+369313,Q739990,Rwagasore,obverse,portrait,7.43,False
+369313,Q457201,Melchior Ndadaye,obverse,portrait,10.12,False
+201634,Q57319,Norodom Sihamoni,obverse,ruler_name,,True
+347583,Q57319,Norodom Sihamoni,obverse,ruler_name,,True
+347583,Q887995,Sisowath,reverse,portrait,7.85,False
+206836,Q160318,Norodom Sihanouk,obverse,portrait,10.65,False
+347586,Q57319,Norodom Sihamoni,obverse,ruler_name,,True
+215643,Q160318,Sihanouk,obverse,titled,10.65,False
+566314,Q57327,Hassanal Bolkiah,obverse,ruler_name,,True
+211143,Q160318,Norodom Sihanouk,obverse,ruler_name,,True
+267582,Q57327,Hassanal Bolkiah,obverse,ruler_name,,True
+526157,Q57327,Haji Hassanal Bolkiah,obverse,portrait,9.66,True
+202777,Q57376,Jigme Khesar Namgyel,watermark,portrait,9.68,False
+204967,Q57376,Jigme Khesar Namgyel Wangchuck,obverse,lead,9.68,False
+203878,Q109857228,José Santos Vargas,obverse,portrait,6.45,False
+210038,Q5877197,Genoveva Rios,obverse,lead,7.97,False
+210038,Q2885655,Tomás Katari,obverse,lead,7.88,False
+210038,Q56346527,Pedro Ignacio Muiba,obverse,lead,7.17,False
+210481,Q761348,Juana Azurduy de Padilla,obverse,lead,8.74,False
+225370,Q644659,John Chilembwe,obverse,titled,8.71,False
+213332,Q1050195,Mehmedalija Mak Dizdar,obverse,lead,7.12,False
+280476,Q18618891,Mokgweetsi Masisi,obverse,titled,10.35,False
+204007,Q18609709,Kgalemang Motsete,obverse,titled,7.75,False
+215219,Q219962,Seretse Khama,obverse,portrait,10.33,False
+1049,Q527112,Joaquím José da Silva Xavier,obverse,portrait,8.62,False
+2253,Q939,Pedro I,obverse,portrait,8.99,False
+2252,Q200812,Manuel Deodoro da Fonseca,obverse,portrait,9.38,False
+666,Q1791364,José Maria da Silva Paranhos Júnior,obverse,portrait,8.55,False
+414220,Q57327,Haji Hassanal Bolkiah,obverse,portrait,8.66,True
+526153,Q57327,Haji Hassanal Bolkiah,obverse,portrait,9.66,True
+526154,Q57327,Haji Hassanal Bolkiah,obverse,portrait,9.66,True
+526156,Q57327,Haji Hassanal Bolkiah,obverse,portrait,9.66,True
+206056,Q57319,Norodom Sihamoni,obverse,ruler_name,,True
+605387,Q160318,Norodom Sihanouk,obverse,titled,10.65,False
+212790,Q1984024,Jorge Barbosa,obverse,portrait,7.85,False
+205124,Q5878,Gabriel García Márquez,obverse,portrait,9.7,False
+205125,Q540230,Carlos Lleras Restrepo,obverse,titled,9.89,False
+551094,Q2688080,Saïd Mohamed Cheikh,obverse,titled,5.2,False
+308516,Q888888,Braulio Carrillo Colina,obverse,portrait,8.55,False
+259225,Q441197,Mauro Fernández Acuña,obverse,portrait,8.13,False
+259226,Q580355,Alfredo González Flores,obverse,portrait,8.51,False
+308581,Q311126,José Figueres Ferrer,obverse,portrait,9.13,False
+338335,Q9036,Nikola Tesla,obverse,portrait,9.45,False
+338336,Q9036,Nikola Tesla,obverse,portrait,9.45,False
+338337,Q9036,Nikola Tesla,obverse,portrait,9.45,False
+207017,Q103285,Jose Marti,obverse,portrait,9.45,False
+207017,Q441003,Célia Sánchez Manduley,watermark,lead,7.07,False
+205114,Q441003,Célia Sánchez Manduley,watermark,lead,7.07,False
+205103,Q554264,Antonio Maceo,obverse,lead,8.74,False
+205106,Q558738,Máximo Gómez,obverse,portrait,8.21,False
+205121,Q26853,Camilo Cienfuegos,watermark,portrait,9.25,False
+205107,Q935398,Calixto García Iñiguez,obverse,portrait,8.65,False
+363161,Q452070,Carlos Manuel de Cespedes,obverse,portrait,8.75,False
+363161,Q103285,José Martí,reverse,portrait,9.45,False
+208154,Q356678,Alfonso López Michelsen,obverse,titled,9.98,False
+206006,Q6163721,Virginia Gutiérrez,obverse,lead,7.16,False
+204972,Q3821922,Debora Arango,watermark,portrait,8.42,False
+467667,Q18244464,Codé di Dona,obverse,portrait,7.35,False
+205424,Q103759,Cesaria Evora,obverse,portrait,9.52,False
+212902,Q298609,Aristides Maria Pereira,obverse,portrait,9.19,False
+2756,Q28930,Bernardo O'Higgins,obverse,portrait,9.38,False
+621763,Q28930,Bernardo O'Higgins,obverse,portrait,9.38,False
+2722,Q965283,Raúl Silva Henríquez,obverse,portrait,9.65,False
+205230,Q203534,Pedro de Valdivia,obverse,portrait,8.74,False
+205230,Q965953,Diego Portales,watermark,portrait,8.74,False
+202327,Q4810975,Ignacio Carrera Pinto,obverse,portrait,7.97,False
+203633,Q1397004,Manuel Rodríguez Erdoíza,obverse,portrait,8.46,False
+205233,Q715410,Arturo Prat,obverse,portrait,8.58,False
+205231,Q439195,Andres Bello,obverse,portrait,9.07,False
+220873,Q5816,Mao Zedong,obverse,portrait,9.7,False
+243357,Q5816,Mao Zedong,obverse,portrait,9.7,False
+208341,Q5816,Mao Zedong,obverse,portrait,9.7,False
+220875,Q5816,Mao Zedong,obverse,portrait,9.7,False
+223863,Q5816,Mao Zedong,obverse,portrait,9.7,False
+205868,Q5816,Mao Zedong,obverse,portrait,9.7,False
+205234,Q80871,Gabriela Mistral,obverse,portrait,9.7,False
+202774,Q57376,Jigme Khesar Namgyel,watermark,portrait,9.68,False
+202774,Q200273,Jigme Singye Wangchuck,obverse,lead,9.38,False
+480195,Q542559,George Cadle Price,obverse,portrait,9.0,False
+203426,Q57313,José Eduardo dos Santos,obverse,portrait,9.59,False
+203426,Q181665,António Agostinho Neto,obverse,dates,9.48,False
+209191,Q57313,José Eduardo dos Santos,obverse,portrait,9.59,False
+209191,Q181665,António Agostinho Neto,obverse,dates,9.48,False
+248104,Q181665,António Agostinho Neto,obverse,portrait,9.48,False
+248105,Q181665,António Agostinho Neto,obverse,portrait,9.48,False
+239545,Q181665,António Agostinho Neto,obverse,portrait,9.48,False
+280368,Q181665,António Agostinho Neto,obverse,portrait,9.48,False
+303905,Q181665,António Agostinho Neto,obverse,portrait,9.48,False
+203877,Q315507,Manuel Belgrano,obverse,portrait,9.27,False
+372606,Q134160,José Francisco de San Martín,obverse,portrait,8.63,False
+414108,Q6004493,María Remedios del Valle,watermark,portrait,8.17,False
+414108,Q315507,Manuel Belgrano,watermark,portrait,9.27,False
+441514,Q722738,Juan Bautista Alberdi,obverse,portrait,8.89,False
+213548,Q2395053,Parouir Sévak,obverse,portrait,6.96,False
+205564,Q180636,Tigran Petrosian,obverse,portrait,9.05,False
+213569,Q207356,William Saroyan,obverse,lead,9.0,False
+202447,Q181665,António Agostinho Neto,obverse,dates,9.48,False
+202447,Q57313,José Eduardo dos Santos,obverse,portrait,9.59,False
+216743,Q179825,Abdelkader ibn Muhieddine,watermark,portrait,9.3,False
+201638,Q179825,Abdelkader,watermark,portrait,10.3,False
+386478,Q43274,Charles III,obverse,ruler_name,,True
+386477,Q43274,Charles III,obverse,ruler_name,,True
+386475,Q43274,Charles III,obverse,ruler_name,,True
+386474,Q43274,Charles III,obverse,ruler_name,,True
+213570,Q351670,Komitas Vardapet,obverse,portrait,8.83,False
+201578,Q128664,Wilfrid Laurier,obverse,portrait,10.21,False
+201585,Q9682,Elizabeth II,obverse,ruler_name,,True
+201588,Q128633,William Lyon Mackenzie King,obverse,portrait,9.26,False
+201924,Q128655,Robert Laird Borden,obverse,portrait,10.09,False
+202732,Q153620,Amanullah Khan,obverse,dates,9.33,False
+202805,Q47007,Naim Frashëri,obverse,portrait,9.04,False
+319152,Q46932,Ismail Qemali,obverse,portrait,9.22,False
+299484,Q443883,Pjetër Bogdani,obverse,portrait,5.82,False
+304525,Q2429767,Ali Ammar,title,title,7.87,False
+272431,Q2827683,Ahmed Zabana,reverse,lead,7.8,False
+201672,Q7933011,Viola Desmond,obverse,portrait,8.68,False
+218105,Q981432,Frank País,obverse,portrait,8.43,False
+213571,Q181568,Hovhannes Aivazovsky,obverse,portrait,6.5,False
+410263,Q43274,Charles III,obverse,ruler_name,,True
+320433,Q5076999,Charles Duncan O’Neal,obverse,portrait,5.67,False
+330465,Q7411818,Samuel Jackman Prescod,obverse,portrait,7.75,False
+330466,Q1361644,Errol Barrow,obverse,portrait,8.71,False
+330467,Q707548,Grantley Adams,obverse,portrait,8.42,False
+56031,Q155004,Philippe,obverse,ruler_name,,True
+56032,Q155004,Philippe,obverse,ruler_name,,True
+56034,Q155004,Philippe,obverse,ruler_name,,True
+56035,Q155004,Philippe,obverse,ruler_name,,True
+3207,Q9682,Elizabeth II,obverse,ruler_name,,True
+5408,Q9682,Elizabeth II,obverse,ruler_name,,True
+3211,Q9682,Elizabeth II,obverse,ruler_name,,True
+2238,Q9682,Elizabeth II,obverse,ruler_name,,True
+2239,Q9682,Elizabeth II,obverse,ruler_name,,True
+2237,Q9682,Elizabeth II,obverse,ruler_name,,True
+480190,Q7185683,Philip Goldson,obverse,portrait,6.97,False
+480191,Q542559,George Cadle Price,obverse,portrait,9.0,False
+480192,Q7185683,Philip Goldson,obverse,portrait,6.97,False
+480193,Q542559,George Cadle Price,obverse,portrait,9.0,False
+480194,Q7185683,Philip Goldson,obverse,portrait,6.97,False
+320408,Q954650,Frank Worrell,obverse,portrait,9.32,False
+204778,Q191375,Mujibur Rahman,obverse,portrait,10.67,False
+404575,Q57352,Hamad Bin Isa al Khalifa,obverse,ruler_name,,True
+404570,Q57352,Hamad Bin Isa Al Khalifa,obverse,ruler_name,,True
+416666,Q43274,Charles III,obverse,ruler_name,,True
+416669,Q43274,Charles III,obverse,ruler_name,,True
+416678,Q43274,Charles III,obverse,ruler_name,,True
+381884,Q43274,Charles III,obverse,ruler_name,,True
+399676,Q43274,Charles III,obverse,ruler_name,,True
+202026,Q9682,Elizabeth II,obverse,ruler_name,,True
+202870,Q939297,David Unaipon,obverse,portrait,8.58,False
+202870,Q2376505,Edith Cowan,reverse,portrait,8.77,False
+239038,Q237607,Nellie Melba,obverse,titled,10.13,False
+213573,Q309953,Gregory the Illuminator,obverse,portrait,8.97,False
+239038,Q2731333,John Monash,reverse,titled,9.82,False
+9761,Q18456,Bertha von Suttner,obverse,portrait,9.2,False
+201541,Q9682,Elizabeth II,obverse,ruler_name,,True
+456584,Q920953,Lynden O. Pindling,obverse,portrait,8.32,False
+215575,Q9682,Elizabeth II,obverse,ruler_name,,True
+237875,Q26179096,Cecil Wallace-Whitfield,obverse,portrait,7.6,False
+621457,Q7596655,Stafford Sands,obverse,portrait,8.1,False
+274420,Q1897710,Milo B. Butler,obverse,portrait,7.87,False
+274420,Q104049,Sidney Poitier,reverse,titled,10.7,False
+310380,Q709125,Arthur Dion Hanna,obverse,portrait,8.58,False
+7905,Q254,Wolfgang Amadeus Mozart,obverse,portrait,9.45,False
+218106,Q1602086,Ignacio Agramonte y Loynáz,obverse,portrait,8.17,False
+210484,Q468810,Tupak Katari,obverse,lead,7.1,False
+597549,Q4583027,Mariana Grajales Cuello,obverse,lead,8.42,False
+274124,Q38823,Ruhollah Khomeini,obverse,portrait,9.7,False
+209877,Q38823,Ruhollah Khomeini,obverse,portrait,10.7,False
+274125,Q38823,Ruhollah Khomeini,obverse,portrait,9.7,False
+209897,Q38823,Ruhollah Khomeini,obverse,portrait,10.7,False
+205553,Q36359,Hammurabi,reverse,titled,10.45,False
+208926,Q208477,Moshe Sharett,obverse,portrait,9.36,False
+202322,Q241180,Rachel Bluwstein Sela,obverse,portrait,8.8,False
+206880,Q133042,Shmuel Yosef Agnon,obverse,portrait,9.69,False
+202912,Q521410,Shaul Tchernichovsky,obverse,portrait,5.92,False
+210858,Q128894,Itzhak Ben-Zvi,obverse,portrait,7.72,False
+206853,Q138007,Leah Goldberg,obverse,lead,9.02,False
+211225,Q299100,Zalman Shazar,obverse,portrait,9.17,False
+206986,Q1340536,Nathan Alterman,obverse,portrait,8.77,False
+6382,Q1430,Marcus Aurelius,obverse,portrait,9.45,False
+14369,Q265034,Alexander Bustamante,reverse,portrait,9.82,False
+206243,Q38823,Ruhollah Khomeini,obverse,portrait,10.7,False
+274123,Q38823,Ruhollah Musavi Khomeini,watermark,portrait,8.7,False
+210255,Q38823,Ruhollah Khomeini,obverse,titled,10.7,False
+203070,Q321275,Jón Sigurðsson,watermark,portrait,8.98,False
+211705,Q1364913,Jóhannes S. Kjarval,obverse,portrait,8.77,False
+211705,Q321275,Jón Sigurðsson,watermark,portrait,8.98,False
+206540,Q559098,Jónas Hallgrímsson,obverse,portrait,8.92,False
+202960,Q1001,Mahatma Gandhi,watermark,lead,9.7,False
+203081,Q1001,Gandhi,obverse,titled,8.7,False
+202624,Q1001,Gandhi,obverse,titled,8.7,False
+202325,Q1001,Gandhi,obverse,titled,8.7,False
+202321,Q1001,Gandhi,obverse,titled,8.7,False
+3531,Q1397508,Norman Manley,reverse,portrait,8.62,False
+202288,Q1001,Gandhi,obverse,titled,8.7,False
+102248,Q12485593,Herman Johannes,title,title,8.42,False
+338503,Q6892071,Mohammad Husni Thamrin,obverse,portrait,8.2,False
+338508,Q3083011,Frans Kaisiepo,obverse,lead,8.46,False
+338506,Q4202141,Gerungan Saul Samuel Jacob Ratulangi,obverse,titled,8.58,False
+338509,Q29050,Mohammad Hatta,obverse,lead,9.25,False
+206523,Q38823,Ruhollah Khomeini,watermark,portrait,9.7,False
+203701,Q38823,Ruhollah Musavi Khomeini,obverse,portrait,8.7,False
+207635,Q38823,Ruhollah Musavi Khomeini,obverse,portrait,8.7,False
+210117,Q38823,Ruhollah Khomeini,obverse,lead,9.7,False
+202296,Q1001,Gandhi,obverse,titled,8.7,False
+217077,Q508823,Ferenc Deák,watermark,portrait,8.68,False
+14370,Q478425,George William Gordon,reverse,portrait,8.26,False
+205998,Q328958,Samuel Sharpe,obverse,portrait,8.16,False
+319551,Q469775,Moshoeshoe I,obverse,portrait,8.96,False
+319561,Q544951,Moshoeshoe II,obverse,portrait,8.96,False
+319561,Q57537,Letsie III,obverse,ruler_name,,True
+319561,Q469775,Moshoeshoe I,obverse,portrait,8.96,False
+319562,Q544951,Moshoeshoe II,obverse,portrait,8.96,False
+319562,Q57537,Letsie III,obverse,ruler_name,,True
+218107,Q1712338,Julio Antonio Mella McPartland,obverse,portrait,8.37,False
+319562,Q469775,Moshoeshoe I,obverse,portrait,8.96,False
+319563,Q544951,Moshoeshoe II,obverse,portrait,8.96,False
+319563,Q57537,Letsie III,obverse,ruler_name,,True
+319563,Q469775,Moshoeshoe I,obverse,portrait,8.96,False
+319564,Q544951,Moshoeshoe II,obverse,portrait,8.96,False
+319564,Q57537,Letsie III,obverse,ruler_name,,True
+319564,Q469775,Moshoeshoe I,obverse,portrait,8.96,False
+343584,Q879069,Edward James Roye,obverse,portrait,8.77,False
+343586,Q360164,Joseph Jenkins Roberts,obverse,portrait,9.15,False
+333678,Q336212,William Richard Tolbert Jr,obverse,portrait,8.63,False
+205130,Q212388,Omar al Mukhtar,obverse,lead,9.38,False
+319551,Q57537,Letsie III,obverse,ruler_name,,True
+319551,Q544951,Moshoeshoe II,obverse,portrait,8.96,False
+348994,Q320100,Kaysone Phomvihane,obverse,portrait,9.07,False
+348995,Q320100,Kaysone Phomvihane,obverse,lead,9.07,False
+202221,Q1240351,Donald Sangster,obverse,titled,9.62,False
+207008,Q274041,Nanny of the Maroons,obverse,lead,8.01,False
+218742,Q365395,Michael Manley,obverse,lead,9.02,False
+218743,Q982324,Hugh Shearer,obverse,lead,8.68,False
+385520,Q442225,KITASATO Shibasaburō,obverse,portrait,9.3,False
+203032,Q81731,Murasaki Shikibu,reverse,lead,9.7,False
+385523,Q514524,TSUDA Umeko,obverse,portrait,8.77,False
+385524,Q704995,SHIBUSAWA Eiichi,obverse,portrait,8.74,False
+6282,Q57464,Abdullah II,obverse,ruler_name,,True
+79681,Q272504,Marcus Garvey,reverse,portrait,9.18,False
+1735,Q57464,Abdullah II ibn Al-Hussein,obverse,lead,9.7,True
+375768,Q294365,Talal Ibn Abdullah,obverse,titled,10.29,False
+373084,Q146906,Hussein II,watermark,titled,8.56,False
+359184,Q57464,Abdullah II,obverse,ruler_name,,True
+610176,Q836856,Togolok Moldo,obverse,portrait,8.17,False
+204869,Q1961785,Alıqul Osmonov,obverse,dates,6.71,False
+204249,Q320100,Kaysone Phomvihane,obverse,lead,9.07,False
+333549,Q320100,Kaysone Phomvihane,obverse,lead,9.07,False
+343576,Q320100,Kaysone Phomvihane,obverse,portrait,9.07,False
+343577,Q320100,Kaysone Phomvihane,obverse,portrait,9.07,False
+8447,Q57464,Abdullah II bin Al-Hussein,obverse,ruler_name,,True
+204818,Q177903,Stephen I,obverse,portrait,9.9,False
+208516,Q2983255,,override,override,,False
+204822,Q279397,Count István Széchenyi,obverse,portrait,8.1,False
+295724,Q3445663,Salomé Ureña de Henriquez,obverse,portrait,6.96,False
+295724,Q1153831,Pedro Henriquez Ureña,obverse,portrait,8.55,False
+311965,Q188122,Juan Pablo Duarte,watermark,portrait,8.87,False
+324914,Q188122,Juan Pablo Duarte,watermark,portrait,8.87,False
+426907,Q188122,Juan Pablo Duarte,watermark,portrait,8.87,False
+324915,Q188122,Juan Pablo Duarte,watermark,lead,8.87,False
+9329,Q635,Cleopatra,reverse,portrait,9.45,False
+203933,Q1523,Ramses II,reverse,portrait,9.2,False
+205827,Q157899,Thutmose III,watermark,titled,10.04,False
+332536,Q635,Cleopatra,reverse,titled,10.45,False
+210257,Q81794,Akhenaton,watermark,titled,10.35,False
+166312,Q57340,Mswati III,obverse,ruler_name,,True
+282023,Q57340,Mswati III,obverse,ruler_name,,True
+282024,Q57340,Mswati III,obverse,ruler_name,,True
+282025,Q57340,Mswati III,obverse,ruler_name,,True
+324911,Q6066408,Patria Mirabal,obverse,lead,8.2,False
+210624,Q59885,Matías Ramón Mella Castillo,obverse,dates,7.01,False
+210624,Q188122,Juan Pablo Duarte Díez,obverse,dates,7.37,False
+210624,Q2397833,Francisco del Rosario Sánchez,obverse,dates,8.62,False
+211120,Q1884762,Mahamoud Harbi,obverse,portrait,8.13,False
+536205,Q1004037,Frederik X,obverse,portrait,10.29,True
+536204,Q1004037,Frederik X,obverse,portrait,10.29,True
+252364,Q78492,Tomáš Garrigue Masaryk,obverse,lead,9.43,False
+218057,Q271731,Ema Destinnová,obverse,portrait,8.52,False
+207549,Q157970,Božena Némcová,watermark,portrait,8.87,False
+231886,Q12735,Jan Ámos Komenský,watermark,lead,9.45,False
+211123,Q297667,Hassan Gouled Aptidon,obverse,portrait,10.19,False
+443102,Q57340,Mswati III,obverse,ruler_name,,True
+2148,Q155581,Wenceslas,reverse,titled,8.49,False
+603606,Q442556,Haydée Santamaría Cuadrado,obverse,lead,8.65,False
+577277,Q441003,Celia Sánchez Manduley,obverse,lead,7.07,False
+45819,Q188122,Juan Pablo Duarte y Diez,reverse,portrait,7.37,False
+156035,Q188122,Juan Pablo Duarte y Diez,reverse,portrait,7.37,False
+165951,Q59885,Matías Ramón Mella,reverse,portrait,8.51,False
+3563,Q888631,Gregorio Luperón,reverse,portrait,8.55,False
+189944,Q888631,Gregorio Luperón,reverse,portrait,8.55,False
+209940,Q59885,Matías Ramón Mella,obverse,portrait,8.51,False
+204789,Q888631,Gregorio Luperon,obverse,portrait,8.55,False
+603608,Q466662,Vilma Espín Guillois,obverse,lead,9.05,False
+441633,Q57340,Mswati III,obverse,ruler_name,,True
+323392,Q155669,Charles IV,watermark,titled,10.34,False
+303938,Q57340,King Mswati III,obverse,lead,9.58,True
+215140,Q679362,Justo Rufino Barrios,obverse,titled,8.62,False
+213346,Q327382,Miguel Garcia Granados,obverse,titled,8.58,False
+214923,Q1274036,Mariano Gálvez,obverse,lead,8.32,False
+214995,Q1373530,Francisco Marroquín,obverse,lead,5.32,False
+366713,Q5997982,Mariano Valverde,obverse,lead,6.9,False
+5766,Q205783,Toussaint Louverture,obverse,lead,9.2,False
+206681,Q353458,Henri Christophe,obverse,portrait,9.1,False
+204977,Q886457,Florvil Hyppolite,obverse,lead,8.51,False
+7029,Q2418328,Lempira,reverse,portrait,8.62,False
+3190,Q2418328,Lempira,reverse,portrait,8.62,False
+203998,Q2418328,Indio Lempira,obverse,portrait,7.12,False
+204950,Q888054,Marco Aurelio Soto,obverse,dates,8.68,False
+204898,Q332111,Francisco Morazán,obverse,portrait,9.03,False
+204889,Q881007,José Trinidad Cabañas,obverse,lead,8.55,False
+215584,Q881133,Juan Manuel Galvez Duron,obverse,portrait,8.65,False
+412298,Q5556348,Ramón Rosa,obverse,lead,7.97,False
+201619,Q181333,Ferenc Rákóczi,watermark,portrait,8.01,False
+211537,Q188634,Matthias Corvinus,obverse,portrait,10.5,False
+202968,Q885550,Jose Maria Orellana,obverse,lead,8.65,False
+6351,Q205545,Eleftherios Venizelos,obverse,portrait,9.19,False
+412299,Q1536185,José Cecilio Díaz del Valle,obverse,portrait,6.71,False
+4293,Q319684,Rigas Fereos,obverse,portrait,7.4,False
+202637,Q57340,Mswati III,obverse,ruler_name,,True
+6350,Q220430,Ioannis Capodistrias,obverse,portrait,7.83,False
+381132,Q57340,Mswati III,obverse,ruler_name,,True
+393686,Q298180,Simone Veil,obverse,portrait,9.46,False
+393687,Q151972,Josephine Baker,obverse,portrait,9.69,False
+215702,Q310896,Niko Pirosmanashvili,obverse,portrait,6.25,False
+224675,Q379612,Akaki Tsereteli,obverse,lead,6.12,False
+232713,Q359956,Vakhtang Gorgasali,reverse,titled,5.53,False
+232713,Q333411,Ilia Chavchavadze,watermark,portrait,6.44,False
+204824,Q313494,Gábor Bethlen,obverse,portrait,9.35,False
+225359,Q1278627,Ebenezer Ako-Adjei,obverse,lead,8.2,False
+621526,Q8620,Kwame Nkrumah,obverse,titled,10.7,False
+225359,Q8620,Kwame Nkrumah,obverse,lead,9.7,False
+621614,Q15457178,Theodosia Salome Okoh,obverse,lead,8.65,False
+621626,Q326523,Peter Porekuu Dery,obverse,titled,9.68,False
+621625,Q1679925,James Emman Kwegyir Aggrey,obverse,titled,7.88,False
+225359,Q1338363,Emmanuel Obetsebi-Lamptey,obverse,lead,8.2,False
+225359,Q377908,Joseph Boakye Danquah,obverse,lead,8.58,False
+225359,Q50989,Edward Akufo-Addo,obverse,lead,8.94,False
+225359,Q2580160,William Ofori Atta,obverse,lead,8.26,False
+621605,Q1254,Kofi Annan,obverse,lead,9.7,False
+101225,Q367825,,ruler,numista_ruler,,True
+41121,Q9682,,ruler,numista_ruler,,True
+54955,Q154952,,ruler,numista_ruler,,True
+54954,Q154952,,ruler,numista_ruler,,True
+54959,Q154952,,ruler,numista_ruler,,True
+54960,Q154952,,ruler,numista_ruler,,True
+54957,Q154952,,ruler,numista_ruler,,True
+54958,Q154952,,ruler,numista_ruler,,True
+27395,Q57553,,ruler,numista_ruler,,True
+56039,Q155004,,ruler,numista_ruler,,True
+56033,Q155004,,ruler,numista_ruler,,True
+404564,Q57352,,ruler,numista_ruler,,True
+404566,Q57352,,ruler,numista_ruler,,True
+404569,Q57352,,ruler,numista_ruler,,True
+566939,Q57327,,ruler,numista_ruler,,True
+218133,Q57327,,ruler,numista_ruler,,True
+218134,Q57327,,ruler,numista_ruler,,True
+6283,Q57464,,ruler,numista_ruler,,True
+375766,Q57464,,ruler,numista_ruler,,True
+375768,Q57464,,ruler,numista_ruler,,True
+585816,Q161319,,ruler,numista_ruler,,True
+585817,Q161319,,ruler,numista_ruler,,True
+585818,Q161319,,ruler,numista_ruler,,True
+585819,Q161319,,ruler,numista_ruler,,True
+585820,Q161319,,ruler,numista_ruler,,True
+585821,Q161319,,ruler,numista_ruler,,True
+585822,Q161319,,ruler,numista_ruler,,True
+585823,Q161319,,ruler,numista_ruler,,True
+218132,Q57327,,ruler,numista_ruler,,True
+218135,Q57327,,ruler,numista_ruler,,True
+218136,Q57327,,ruler,numista_ruler,,True
+206836,Q57319,,ruler,numista_ruler,,True
+605387,Q57319,,ruler,numista_ruler,,True

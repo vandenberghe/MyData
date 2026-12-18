@@ -1,0 +1,258 @@
+country,iso_alpha2,iso_alpha3,sovereign_state,un_member,un_observer,currency_code,currency_name,currency_numeric,minor_units,currency_shared_by_n_entities,iso4217_country_name
+Afghanistan,AF,AFG,True,True,False,AFN,Afghani,971,2,1,AFGHANISTAN
+Albania,AL,ALB,True,True,False,ALL,Lek,008,2,1,ALBANIA
+Algeria,DZ,DZA,True,True,False,DZD,Algerian Dinar,012,2,1,ALGERIA
+American Samoa,AS,ASM,False,False,False,USD,US Dollar,840,2,19,AMERICAN SAMOA
+Andorra,AD,AND,True,True,False,EUR,Euro,978,2,36,ANDORRA
+Angola,AO,AGO,True,True,False,AOA,Kwanza,973,2,1,ANGOLA
+Anguilla,AI,AIA,False,False,False,XCD,East Caribbean Dollar,951,2,8,ANGUILLA
+Antigua and Barbuda,AG,ATG,True,True,False,XCD,East Caribbean Dollar,951,2,8,ANTIGUA AND BARBUDA
+Arab Monetary Fund,,,False,False,False,XAD,Arab Accounting Dinar,396,2,0,ARAB MONETARY FUND
+Argentina,AR,ARG,True,True,False,ARS,Argentine Peso,032,2,1,ARGENTINA
+Armenia,AM,ARM,True,True,False,AMD,Armenian Dram,051,2,1,ARMENIA
+Aruba,AW,ABW,False,False,False,AWG,Aruban Florin,533,2,1,ARUBA
+Australia,AU,AUS,True,True,False,AUD,Australian Dollar,036,2,8,AUSTRALIA
+Austria,AT,AUT,True,True,False,EUR,Euro,978,2,36,AUSTRIA
+Azerbaijan,AZ,AZE,True,True,False,AZN,Azerbaijan Manat,944,2,1,AZERBAIJAN
+Bahamas,BS,BHS,True,True,False,BSD,Bahamian Dollar,044,2,1,BAHAMAS (THE)
+Bahrain,BH,BHR,True,True,False,BHD,Bahraini Dinar,048,3,1,BAHRAIN
+Bangladesh,BD,BGD,True,True,False,BDT,Taka,050,2,1,BANGLADESH
+Barbados,BB,BRB,True,True,False,BBD,Barbados Dollar,052,2,1,BARBADOS
+Belarus,BY,BLR,True,True,False,BYN,Belarusian Ruble,933,2,1,BELARUS
+Belgium,BE,BEL,True,True,False,EUR,Euro,978,2,36,BELGIUM
+Belize,BZ,BLZ,True,True,False,BZD,Belize Dollar,084,2,1,BELIZE
+Benin,BJ,BEN,True,True,False,XOF,CFA Franc BCEAO,952,0,8,BENIN
+Bermuda,BM,BMU,False,False,False,BMD,Bermudian Dollar,060,2,1,BERMUDA
+Bhutan,BT,BTN,True,True,False,BTN,Ngultrum,064,2,1,BHUTAN
+Bhutan,BT,BTN,True,True,False,INR,Indian Rupee,356,2,2,BHUTAN
+Bolivia,BO,BOL,True,True,False,BOB,Boliviano,068,2,1,BOLIVIA (PLURINATIONAL STATE OF)
+"Bonaire, Sint Eustatius and Saba",BQ,BES,False,False,False,USD,US Dollar,840,2,19,"BONAIRE, SINT EUSTATIUS AND SABA"
+Bosnia and Herzegovina,BA,BIH,True,True,False,BAM,Convertible Mark,977,2,1,BOSNIA AND HERZEGOVINA
+Botswana,BW,BWA,True,True,False,BWP,Pula,072,2,1,BOTSWANA
+Bouvet Island,BV,BVT,False,False,False,NOK,Norwegian Krone,578,2,3,BOUVET ISLAND
+Brazil,BR,BRA,True,True,False,BRL,Brazilian Real,986,2,1,BRAZIL
+British Indian Ocean Territory,IO,IOT,False,False,False,USD,US Dollar,840,2,19,BRITISH INDIAN OCEAN TERRITORY (THE)
+Brunei Darussalam,BN,BRN,True,True,False,BND,Brunei Dollar,096,2,1,BRUNEI DARUSSALAM
+Bulgaria,BG,BGR,True,True,False,EUR,Euro,978,2,36,BULGARIA
+Burkina Faso,BF,BFA,True,True,False,XOF,CFA Franc BCEAO,952,0,8,BURKINA FASO
+Burundi,BI,BDI,True,True,False,BIF,Burundi Franc,108,0,1,BURUNDI
+Cabo Verde,CV,CPV,True,True,False,CVE,Cabo Verde Escudo,132,2,1,CABO VERDE
+Cambodia,KH,KHM,True,True,False,KHR,Riel,116,2,1,CAMBODIA
+Cameroon,CM,CMR,True,True,False,XAF,CFA Franc BEAC,950,0,6,CAMEROON
+Canada,CA,CAN,True,True,False,CAD,Canadian Dollar,124,2,1,CANADA
+Cayman Islands,KY,CYM,False,False,False,KYD,Cayman Islands Dollar,136,2,1,CAYMAN ISLANDS (THE)
+Central African Republic,CF,CAF,True,True,False,XAF,CFA Franc BEAC,950,0,6,CENTRAL AFRICAN REPUBLIC (THE)
+Chad,TD,TCD,True,True,False,XAF,CFA Franc BEAC,950,0,6,CHAD
+Chile,CL,CHL,True,True,False,CLP,Chilean Peso,152,0,1,CHILE
+China,CN,CHN,True,True,False,CNY,Yuan Renminbi,156,2,1,CHINA
+Christmas Island,CX,CXR,False,False,False,AUD,Australian Dollar,036,2,8,CHRISTMAS ISLAND
+Cocos (Keeling) Islands,CC,CCK,False,False,False,AUD,Australian Dollar,036,2,8,COCOS (KEELING) ISLANDS (THE)
+Colombia,CO,COL,True,True,False,COP,Colombian Peso,170,2,1,COLOMBIA
+Comoros,KM,COM,True,True,False,KMF,Comorian Franc,174,0,1,COMOROS (THE)
+Congo,CG,COG,True,True,False,XAF,CFA Franc BEAC,950,0,6,CONGO (THE)
+"Congo, The Democratic Republic of the",CD,COD,True,True,False,CDF,Congolese Franc,976,2,1,CONGO (THE DEMOCRATIC REPUBLIC OF THE)
+Cook Islands,CK,COK,False,False,False,NZD,New Zealand Dollar,554,2,5,COOK ISLANDS (THE)
+Costa Rica,CR,CRI,True,True,False,CRC,Costa Rican Colon,188,2,1,COSTA RICA
+Croatia,HR,HRV,True,True,False,EUR,Euro,978,2,36,CROATIA
+Cuba,CU,CUB,True,True,False,CUP,Cuban Peso,192,2,1,CUBA
+Curaçao,CW,CUW,False,False,False,XCG,Caribbean Guilder,532,2,2,CURAÇAO
+Cyprus,CY,CYP,True,True,False,EUR,Euro,978,2,36,CYPRUS
+Czechia,CZ,CZE,True,True,False,CZK,Czech Koruna,203,2,1,CZECHIA
+Côte d'Ivoire,CI,CIV,True,True,False,XOF,CFA Franc BCEAO,952,0,8,CÔTE D'IVOIRE
+Denmark,DK,DNK,True,True,False,DKK,Danish Krone,208,2,3,DENMARK
+Djibouti,DJ,DJI,True,True,False,DJF,Djibouti Franc,262,0,1,DJIBOUTI
+Dominica,DM,DMA,True,True,False,XCD,East Caribbean Dollar,951,2,8,DOMINICA
+Dominican Republic,DO,DOM,True,True,False,DOP,Dominican Peso,214,2,1,DOMINICAN REPUBLIC (THE)
+Ecuador,EC,ECU,True,True,False,USD,US Dollar,840,2,19,ECUADOR
+Egypt,EG,EGY,True,True,False,EGP,Egyptian Pound,818,2,1,EGYPT
+El Salvador,SV,SLV,True,True,False,SVC,El Salvador Colon,222,2,1,EL SALVADOR
+El Salvador,SV,SLV,True,True,False,USD,US Dollar,840,2,19,EL SALVADOR
+Equatorial Guinea,GQ,GNQ,True,True,False,XAF,CFA Franc BEAC,950,0,6,EQUATORIAL GUINEA
+Eritrea,ER,ERI,True,True,False,ERN,Nakfa,232,2,1,ERITREA
+Estonia,EE,EST,True,True,False,EUR,Euro,978,2,36,ESTONIA
+Eswatini,SZ,SWZ,True,True,False,SZL,Lilangeni,748,2,1,ESWATINI
+Ethiopia,ET,ETH,True,True,False,ETB,Ethiopian Birr,230,2,1,ETHIOPIA
+European Union,,,False,False,False,EUR,Euro,978,2,36,EUROPEAN UNION
+Falkland Islands (Malvinas),FK,FLK,False,False,False,FKP,Falkland Islands Pound,238,2,1,FALKLAND ISLANDS (THE) [MALVINAS]
+Faroe Islands,FO,FRO,False,False,False,DKK,Danish Krone,208,2,3,FAROE ISLANDS (THE)
+Fiji,FJ,FJI,True,True,False,FJD,Fiji Dollar,242,2,1,FIJI
+Finland,FI,FIN,True,True,False,EUR,Euro,978,2,36,FINLAND
+France,FR,FRA,True,True,False,EUR,Euro,978,2,36,FRANCE
+French Guiana,GF,GUF,False,False,False,EUR,Euro,978,2,36,FRENCH GUIANA
+French Polynesia,PF,PYF,False,False,False,XPF,CFP Franc,953,0,3,FRENCH POLYNESIA
+French Southern Territories,TF,ATF,False,False,False,EUR,Euro,978,2,36,FRENCH SOUTHERN TERRITORIES (THE)
+Gabon,GA,GAB,True,True,False,XAF,CFA Franc BEAC,950,0,6,GABON
+Gambia,GM,GMB,True,True,False,GMD,Dalasi,270,2,1,GAMBIA (THE)
+Georgia,GE,GEO,True,True,False,GEL,Lari,981,2,1,GEORGIA
+Germany,DE,DEU,True,True,False,EUR,Euro,978,2,36,GERMANY
+Ghana,GH,GHA,True,True,False,GHS,Ghana Cedi,936,2,1,GHANA
+Gibraltar,GI,GIB,False,False,False,GIP,Gibraltar Pound,292,2,1,GIBRALTAR
+Greece,GR,GRC,True,True,False,EUR,Euro,978,2,36,GREECE
+Greenland,GL,GRL,False,False,False,DKK,Danish Krone,208,2,3,GREENLAND
+Grenada,GD,GRD,True,True,False,XCD,East Caribbean Dollar,951,2,8,GRENADA
+Guadeloupe,GP,GLP,False,False,False,EUR,Euro,978,2,36,GUADELOUPE
+Guam,GU,GUM,False,False,False,USD,US Dollar,840,2,19,GUAM
+Guatemala,GT,GTM,True,True,False,GTQ,Quetzal,320,2,1,GUATEMALA
+Guernsey,GG,GGY,False,False,False,GBP,Pound Sterling,826,2,4,GUERNSEY
+Guinea,GN,GIN,True,True,False,GNF,Guinean Franc,324,0,1,GUINEA
+Guinea-Bissau,GW,GNB,True,True,False,XOF,CFA Franc BCEAO,952,0,8,GUINEA-BISSAU
+Guyana,GY,GUY,True,True,False,GYD,Guyana Dollar,328,2,1,GUYANA
+Haiti,HT,HTI,True,True,False,HTG,Gourde,332,2,1,HAITI
+Haiti,HT,HTI,True,True,False,USD,US Dollar,840,2,19,HAITI
+Heard Island and McDonald Islands,HM,HMD,False,False,False,AUD,Australian Dollar,036,2,8,HEARD ISLAND AND McDONALD ISLANDS
+Holy See (Vatican City State),VA,VAT,True,False,True,EUR,Euro,978,2,36,HOLY SEE (THE)
+Honduras,HN,HND,True,True,False,HNL,Lempira,340,2,1,HONDURAS
+Hong Kong,HK,HKG,False,False,False,HKD,Hong Kong Dollar,344,2,1,HONG KONG
+Hungary,HU,HUN,True,True,False,HUF,Forint,348,2,1,HUNGARY
+Iceland,IS,ISL,True,True,False,ISK,Iceland Krona,352,0,1,ICELAND
+India,IN,IND,True,True,False,INR,Indian Rupee,356,2,2,INDIA
+Indonesia,ID,IDN,True,True,False,IDR,Rupiah,360,2,1,INDONESIA
+Iran,IR,IRN,True,True,False,IRR,Iranian Rial,364,2,1,IRAN (ISLAMIC REPUBLIC OF)
+Iraq,IQ,IRQ,True,True,False,IQD,Iraqi Dinar,368,3,1,IRAQ
+Ireland,IE,IRL,True,True,False,EUR,Euro,978,2,36,IRELAND
+Isle of Man,IM,IMN,False,False,False,GBP,Pound Sterling,826,2,4,ISLE OF MAN
+Israel,IL,ISR,True,True,False,ILS,New Israeli Sheqel,376,2,2,ISRAEL
+Italy,IT,ITA,True,True,False,EUR,Euro,978,2,36,ITALY
+Jamaica,JM,JAM,True,True,False,JMD,Jamaican Dollar,388,2,1,JAMAICA
+Japan,JP,JPN,True,True,False,JPY,Yen,392,0,1,JAPAN
+Jersey,JE,JEY,False,False,False,GBP,Pound Sterling,826,2,4,JERSEY
+Jordan,JO,JOR,True,True,False,JOD,Jordanian Dinar,400,3,2,JORDAN
+Kazakhstan,KZ,KAZ,True,True,False,KZT,Tenge,398,2,1,KAZAKHSTAN
+Kenya,KE,KEN,True,True,False,KES,Kenyan Shilling,404,2,1,KENYA
+Kiribati,KI,KIR,True,True,False,AUD,Australian Dollar,036,2,8,KIRIBATI
+Kuwait,KW,KWT,True,True,False,KWD,Kuwaiti Dinar,414,3,1,KUWAIT
+Kyrgyzstan,KG,KGZ,True,True,False,KGS,Som,417,2,1,KYRGYZSTAN
+Laos,LA,LAO,True,True,False,LAK,Lao Kip,418,2,1,LAO PEOPLE’S DEMOCRATIC REPUBLIC (THE)
+Latvia,LV,LVA,True,True,False,EUR,Euro,978,2,36,LATVIA
+Lebanon,LB,LBN,True,True,False,LBP,Lebanese Pound,422,2,1,LEBANON
+Lesotho,LS,LSO,True,True,False,LSL,Loti,426,2,1,LESOTHO
+Lesotho,LS,LSO,True,True,False,ZAR,Rand,710,2,3,LESOTHO
+Liberia,LR,LBR,True,True,False,LRD,Liberian Dollar,430,2,1,LIBERIA
+Libya,LY,LBY,True,True,False,LYD,Libyan Dinar,434,3,1,LIBYA
+Liechtenstein,LI,LIE,True,True,False,CHF,Swiss Franc,756,2,2,LIECHTENSTEIN
+Lithuania,LT,LTU,True,True,False,EUR,Euro,978,2,36,LITHUANIA
+Luxembourg,LU,LUX,True,True,False,EUR,Euro,978,2,36,LUXEMBOURG
+Macao,MO,MAC,False,False,False,MOP,Pataca,446,2,1,MACAO
+Madagascar,MG,MDG,True,True,False,MGA,Malagasy Ariary,969,2,1,MADAGASCAR
+Malawi,MW,MWI,True,True,False,MWK,Malawi Kwacha,454,2,1,MALAWI
+Malaysia,MY,MYS,True,True,False,MYR,Malaysian Ringgit,458,2,1,MALAYSIA
+Maldives,MV,MDV,True,True,False,MVR,Rufiyaa,462,2,1,MALDIVES
+Mali,ML,MLI,True,True,False,XOF,CFA Franc BCEAO,952,0,8,MALI
+Malta,MT,MLT,True,True,False,EUR,Euro,978,2,36,MALTA
+Marshall Islands,MH,MHL,True,True,False,USD,US Dollar,840,2,19,MARSHALL ISLANDS (THE)
+Martinique,MQ,MTQ,False,False,False,EUR,Euro,978,2,36,MARTINIQUE
+Mauritania,MR,MRT,True,True,False,MRU,Ouguiya,929,2,1,MAURITANIA
+Mauritius,MU,MUS,True,True,False,MUR,Mauritius Rupee,480,2,1,MAURITIUS
+Mayotte,YT,MYT,False,False,False,EUR,Euro,978,2,36,MAYOTTE
+Mexico,MX,MEX,True,True,False,MXN,Mexican Peso,484,2,1,MEXICO
+"Micronesia, Federated States of",FM,FSM,True,True,False,USD,US Dollar,840,2,19,MICRONESIA (FEDERATED STATES OF)
+Moldova,MD,MDA,True,True,False,MDL,Moldovan Leu,498,2,1,MOLDOVA (THE REPUBLIC OF)
+Monaco,MC,MCO,True,True,False,EUR,Euro,978,2,36,MONACO
+Mongolia,MN,MNG,True,True,False,MNT,Tugrik,496,2,1,MONGOLIA
+Montenegro,ME,MNE,True,True,False,EUR,Euro,978,2,36,MONTENEGRO
+Montserrat,MS,MSR,False,False,False,XCD,East Caribbean Dollar,951,2,8,MONTSERRAT
+Morocco,MA,MAR,True,True,False,MAD,Moroccan Dirham,504,2,2,MOROCCO
+Mozambique,MZ,MOZ,True,True,False,MZN,Mozambique Metical,943,2,1,MOZAMBIQUE
+Myanmar,MM,MMR,True,True,False,MMK,Kyat,104,2,1,MYANMAR
+Namibia,NA,NAM,True,True,False,NAD,Namibia Dollar,516,2,1,NAMIBIA
+Namibia,NA,NAM,True,True,False,ZAR,Rand,710,2,3,NAMIBIA
+Nauru,NR,NRU,True,True,False,AUD,Australian Dollar,036,2,8,NAURU
+Nepal,NP,NPL,True,True,False,NPR,Nepalese Rupee,524,2,1,NEPAL
+Netherlands,NL,NLD,True,True,False,EUR,Euro,978,2,36,NETHERLANDS (THE)
+New Caledonia,NC,NCL,False,False,False,XPF,CFP Franc,953,0,3,NEW CALEDONIA
+New Zealand,NZ,NZL,True,True,False,NZD,New Zealand Dollar,554,2,5,NEW ZEALAND
+Nicaragua,NI,NIC,True,True,False,NIO,Cordoba Oro,558,2,1,NICARAGUA
+Niger,NE,NER,True,True,False,XOF,CFA Franc BCEAO,952,0,8,NIGER (THE)
+Nigeria,NG,NGA,True,True,False,NGN,Naira,566,2,1,NIGERIA
+Niue,NU,NIU,False,False,False,NZD,New Zealand Dollar,554,2,5,NIUE
+Norfolk Island,NF,NFK,False,False,False,AUD,Australian Dollar,036,2,8,NORFOLK ISLAND
+North Korea,KP,PRK,True,True,False,KPW,North Korean Won,408,2,1,KOREA (THE DEMOCRATIC PEOPLE’S REPUBLIC OF)
+North Macedonia,MK,MKD,True,True,False,MKD,Denar,807,2,1,NORTH MACEDONIA
+Northern Mariana Islands,MP,MNP,False,False,False,USD,US Dollar,840,2,19,NORTHERN MARIANA ISLANDS (THE)
+Norway,NO,NOR,True,True,False,NOK,Norwegian Krone,578,2,3,NORWAY
+Oman,OM,OMN,True,True,False,OMR,Rial Omani,512,3,1,OMAN
+Pakistan,PK,PAK,True,True,False,PKR,Pakistan Rupee,586,2,1,PAKISTAN
+Palau,PW,PLW,True,True,False,USD,US Dollar,840,2,19,PALAU
+"Palestine, State of",PS,PSE,True,False,True,ILS,New Israeli Sheqel,376,2,2,"PALESTINE, STATE OF"
+"Palestine, State of",PS,PSE,True,False,True,JOD,Jordanian Dinar,400,3,2,"PALESTINE, STATE OF"
+Panama,PA,PAN,True,True,False,PAB,Balboa,590,2,1,PANAMA
+Panama,PA,PAN,True,True,False,USD,US Dollar,840,2,19,PANAMA
+Papua New Guinea,PG,PNG,True,True,False,PGK,Kina,598,2,1,PAPUA NEW GUINEA
+Paraguay,PY,PRY,True,True,False,PYG,Guarani,600,0,1,PARAGUAY
+Peru,PE,PER,True,True,False,PEN,Sol,604,2,1,PERU
+Philippines,PH,PHL,True,True,False,PHP,Philippine Peso,608,2,1,PHILIPPINES (THE)
+Pitcairn,PN,PCN,False,False,False,NZD,New Zealand Dollar,554,2,5,PITCAIRN
+Poland,PL,POL,True,True,False,PLN,Zloty,985,2,1,POLAND
+Portugal,PT,PRT,True,True,False,EUR,Euro,978,2,36,PORTUGAL
+Puerto Rico,PR,PRI,False,False,False,USD,US Dollar,840,2,19,PUERTO RICO
+Qatar,QA,QAT,True,True,False,QAR,Qatari Rial,634,2,1,QATAR
+Romania,RO,ROU,True,True,False,RON,Romanian Leu,946,2,1,ROMANIA
+Russian Federation,RU,RUS,True,True,False,RUB,Russian Ruble,643,2,1,RUSSIAN FEDERATION (THE)
+Rwanda,RW,RWA,True,True,False,RWF,Rwanda Franc,646,0,1,RWANDA
+Réunion,RE,REU,False,False,False,EUR,Euro,978,2,36,RÉUNION
+Saint Barthélemy,BL,BLM,False,False,False,EUR,Euro,978,2,36,SAINT BARTHÉLEMY
+"Saint Helena, Ascension and Tristan da Cunha",SH,SHN,False,False,False,SHP,Saint Helena Pound,654,2,1,"SAINT HELENA, ASCENSION AND TRISTAN DA CUNHA"
+Saint Kitts and Nevis,KN,KNA,True,True,False,XCD,East Caribbean Dollar,951,2,8,SAINT KITTS AND NEVIS
+Saint Lucia,LC,LCA,True,True,False,XCD,East Caribbean Dollar,951,2,8,SAINT LUCIA
+Saint Martin (French part),MF,MAF,False,False,False,EUR,Euro,978,2,36,SAINT MARTIN (FRENCH PART)
+Saint Pierre and Miquelon,PM,SPM,False,False,False,EUR,Euro,978,2,36,SAINT PIERRE AND MIQUELON
+Saint Vincent and the Grenadines,VC,VCT,True,True,False,XCD,East Caribbean Dollar,951,2,8,SAINT VINCENT AND THE GRENADINES
+Samoa,WS,WSM,True,True,False,WST,Tala,882,2,1,SAMOA
+San Marino,SM,SMR,True,True,False,EUR,Euro,978,2,36,SAN MARINO
+Sao Tome and Principe,ST,STP,True,True,False,STN,Dobra,930,2,1,SAO TOME AND PRINCIPE
+Saudi Arabia,SA,SAU,True,True,False,SAR,Saudi Riyal,682,2,1,SAUDI ARABIA
+Senegal,SN,SEN,True,True,False,XOF,CFA Franc BCEAO,952,0,8,SENEGAL
+Serbia,RS,SRB,True,True,False,RSD,Serbian Dinar,941,2,1,SERBIA
+Seychelles,SC,SYC,True,True,False,SCR,Seychelles Rupee,690,2,1,SEYCHELLES
+Sierra Leone,SL,SLE,True,True,False,SLE,Leone,925,2,1,SIERRA LEONE
+Singapore,SG,SGP,True,True,False,SGD,Singapore Dollar,702,2,1,SINGAPORE
+Sint Maarten (Dutch part),SX,SXM,False,False,False,XCG,Caribbean Guilder,532,2,2,SINT MAARTEN (DUTCH PART)
+Slovakia,SK,SVK,True,True,False,EUR,Euro,978,2,36,SLOVAKIA
+Slovenia,SI,SVN,True,True,False,EUR,Euro,978,2,36,SLOVENIA
+Solomon Islands,SB,SLB,True,True,False,SBD,Solomon Islands Dollar,090,2,1,SOLOMON ISLANDS
+Somalia,SO,SOM,True,True,False,SOS,Somali Shilling,706,2,1,SOMALIA
+South Africa,ZA,ZAF,True,True,False,ZAR,Rand,710,2,3,SOUTH AFRICA
+South Korea,KR,KOR,True,True,False,KRW,Won,410,0,1,KOREA (THE REPUBLIC OF)
+South Sudan,SS,SSD,True,True,False,SSP,South Sudanese Pound,728,2,1,SOUTH SUDAN
+Spain,ES,ESP,True,True,False,EUR,Euro,978,2,36,SPAIN
+Sri Lanka,LK,LKA,True,True,False,LKR,Sri Lanka Rupee,144,2,1,SRI LANKA
+Sudan,SD,SDN,True,True,False,SDG,Sudanese Pound,938,2,1,SUDAN (THE)
+Suriname,SR,SUR,True,True,False,SRD,Surinam Dollar,968,2,1,SURINAME
+Svalbard and Jan Mayen,SJ,SJM,False,False,False,NOK,Norwegian Krone,578,2,3,SVALBARD AND JAN MAYEN
+Sweden,SE,SWE,True,True,False,SEK,Swedish Krona,752,2,1,SWEDEN
+Switzerland,CH,CHE,True,True,False,CHF,Swiss Franc,756,2,2,SWITZERLAND
+Syria,SY,SYR,True,True,False,SYP,Syrian Pound,760,2,1,SYRIAN ARAB REPUBLIC
+Taiwan,TW,TWN,False,False,False,TWD,New Taiwan Dollar,901,2,1,TAIWAN (PROVINCE OF CHINA)
+Tajikistan,TJ,TJK,True,True,False,TJS,Somoni,972,2,1,TAJIKISTAN
+Tanzania,TZ,TZA,True,True,False,TZS,Tanzanian Shilling,834,2,1,"TANZANIA, UNITED REPUBLIC OF"
+Thailand,TH,THA,True,True,False,THB,Baht,764,2,1,THAILAND
+Timor-Leste,TL,TLS,True,True,False,USD,US Dollar,840,2,19,TIMOR-LESTE
+Togo,TG,TGO,True,True,False,XOF,CFA Franc BCEAO,952,0,8,TOGO
+Tokelau,TK,TKL,False,False,False,NZD,New Zealand Dollar,554,2,5,TOKELAU
+Tonga,TO,TON,True,True,False,TOP,Pa’anga,776,2,1,TONGA
+Trinidad and Tobago,TT,TTO,True,True,False,TTD,Trinidad and Tobago Dollar,780,2,1,TRINIDAD AND TOBAGO
+Tunisia,TN,TUN,True,True,False,TND,Tunisian Dinar,788,3,1,TUNISIA
+Turkmenistan,TM,TKM,True,True,False,TMT,Turkmenistan New Manat,934,2,1,TURKMENISTAN
+Turks and Caicos Islands,TC,TCA,False,False,False,USD,US Dollar,840,2,19,TURKS AND CAICOS ISLANDS (THE)
+Tuvalu,TV,TUV,True,True,False,AUD,Australian Dollar,036,2,8,TUVALU
+Türkiye,TR,TUR,True,True,False,TRY,Turkish Lira,949,2,1,TÜRKİYE
+Uganda,UG,UGA,True,True,False,UGX,Uganda Shilling,800,0,1,UGANDA
+Ukraine,UA,UKR,True,True,False,UAH,Hryvnia,980,2,1,UKRAINE
+United Arab Emirates,AE,ARE,True,True,False,AED,UAE Dirham,784,2,1,UNITED ARAB EMIRATES (THE)
+United Kingdom,GB,GBR,True,True,False,GBP,Pound Sterling,826,2,4,UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND (THE)
+United States,US,USA,True,True,False,USD,US Dollar,840,2,19,UNITED STATES OF AMERICA (THE)
+United States Minor Outlying Islands,UM,UMI,False,False,False,USD,US Dollar,840,2,19,UNITED STATES MINOR OUTLYING ISLANDS (THE)
+Uruguay,UY,URY,True,True,False,UYU,Peso Uruguayo,858,2,1,URUGUAY
+Uzbekistan,UZ,UZB,True,True,False,UZS,Uzbekistan Sum,860,2,1,UZBEKISTAN
+Vanuatu,VU,VUT,True,True,False,VUV,Vatu,548,0,1,VANUATU
+Venezuela,VE,VEN,True,True,False,VED,Bolívar Soberano,926,2,1,VENEZUELA (BOLIVARIAN REPUBLIC OF)
+Venezuela,VE,VEN,True,True,False,VES,Bolívar Soberano,928,2,1,VENEZUELA (BOLIVARIAN REPUBLIC OF)
+Vietnam,VN,VNM,True,True,False,VND,Dong,704,0,1,VIET NAM
+"Virgin Islands, British",VG,VGB,False,False,False,USD,US Dollar,840,2,19,VIRGIN ISLANDS (BRITISH)
+"Virgin Islands, U.S.",VI,VIR,False,False,False,USD,US Dollar,840,2,19,VIRGIN ISLANDS (U.S.)
+Wallis and Futuna,WF,WLF,False,False,False,XPF,CFP Franc,953,0,3,WALLIS AND FUTUNA
+Western Sahara,EH,ESH,False,False,False,MAD,Moroccan Dirham,504,2,2,WESTERN SAHARA
+Yemen,YE,YEM,True,True,False,YER,Yemeni Rial,886,2,1,YEMEN
+Zambia,ZM,ZMB,True,True,False,ZMW,Zambian Kwacha,967,2,1,ZAMBIA
+Zimbabwe,ZW,ZWE,True,True,False,ZWG,Zimbabwe Gold,924,2,1,ZIMBABWE
+Åland Islands,AX,ALA,False,False,False,EUR,Euro,978,2,36,ÅLAND ISLANDS
